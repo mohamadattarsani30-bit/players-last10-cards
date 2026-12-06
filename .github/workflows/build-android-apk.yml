@@ -1,29 +1,47 @@
-name: Update Players Last-10 Cards
+name: Build Android APK
 
 on:
-  schedule:
-    - cron: "0 */12 * * *"
   workflow_dispatch:
-
-permissions:
-  contents: write
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - "data/players_last10.json"
+      - "README.md"
 
 jobs:
-  fetch-players:
+  build-apk:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
         with:
-          python-version: "3.11"
-      - name: Fetch exact last 10 matches for players
-        run: python3 scripts/fetch_players_last10.py
-      - name: Commit updated JSON
+          node-version: "20"
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+      - name: Prepare web assets
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/players_last10.json
-          git diff --staged --quiet || git commit -m "chore: update players last-10 yellow cards"
-          git push
+          mkdir -p www/data
+          cp index.html www/index.html
+          cp data/players_last10.json www/data/players_last10.json
+      - name: Install Capacitor
+        run: npm install
+      - name: Build Android APK
+        run: |
+          if [ ! -d "android" ]; then
+            npx cap add android
+          fi
+          npx cap sync android
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: players-last10-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30
