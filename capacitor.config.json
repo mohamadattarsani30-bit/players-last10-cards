@@ -1,0 +1,8 @@
+{
+  "appId": "com.mohamadattar.players10",
+  "appName": "کارت زرد ۱۰ بازی بازیکنان",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
