@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T13:02:57Z",
+  "updatedAt": "2026-12-08T00:58:28Z",
   "source": "ESPN Public Soccer API",
   "windowSize": 10,
-  "playerCount": 1353,
+  "playerCount": 1354,
   "leagueCount": 6,
   "leagues": [
     {
@@ -13,22 +13,22 @@
     {
       "code": "esp.1",
       "name": "لالیگا اسپانیا",
-      "playerCount": 291
+      "playerCount": 293
     },
     {
       "code": "ita.1",
       "name": "سری آ ایتالیا",
-      "playerCount": 222
+      "playerCount": 226
     },
     {
       "code": "ger.1",
       "name": "بوندس‌لیگا آلمان",
-      "playerCount": 216
+      "playerCount": 215
     },
     {
       "code": "fra.1",
       "name": "لیگ ۱ فرانسه",
-      "playerCount": 228
+      "playerCount": 224
     },
     {
       "code": "uefa.champions",
@@ -1915,105 +1915,6 @@
           "yc": 0,
           "rc": 0,
           "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "359912",
-      "name": "Facundo Bernal",
-      "team": "Real Betis",
-      "pos": "LM",
-      "leagueCode": "uefa.champions",
-      "leagueName": "لیگ قهرمانان اروپا",
-      "matchesCount": 9,
-      "yellow10": 4,
-      "red10": 1,
-      "avgYellow": 0.44,
-      "cardRatePct": 44,
-      "fouls10": 12,
-      "latestDate": "2026-11-24",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-11-24",
-          "leagueCode": "uefa.champions",
-          "opponent": "S Bratislava",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "7'"
-        },
-        {
-          "date": "2026-11-04",
-          "leagueCode": "uefa.champions",
-          "opponent": "Dortmund",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-17",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "2-5",
-          "yc": 1,
-          "rc": 1,
-          "minute": "53',54'"
-        },
-        {
-          "date": "2026-10-14",
-          "leagueCode": "uefa.champions",
-          "opponent": "Betis",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-20",
-          "leagueCode": "esp.1",
-          "opponent": "Deportivo",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-17",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-14",
-          "leagueCode": "esp.1",
-          "opponent": "Villarreal",
-          "score": "1-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-08",
-          "leagueCode": "uefa.champions",
-          "opponent": "Lille",
-          "score": "2-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "61'"
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "1-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "64'"
         }
       ]
     },
@@ -4331,6 +4232,222 @@
       ]
     },
     {
+      "id": "332246",
+      "name": "Andrés Castrín",
+      "team": "Sevilla",
+      "pos": "CD-R",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
+      "matchesCount": 10,
+      "yellow10": 4,
+      "red10": 0,
+      "avgYellow": 0.4,
+      "cardRatePct": 40,
+      "fouls10": 8,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-16",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "esp.1",
+          "opponent": "Málaga",
+          "score": "6-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "esp.1",
+          "opponent": "Real Sociedad",
+          "score": "2-4",
+          "yc": 1,
+          "rc": 0,
+          "minute": "86'"
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "61'"
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "esp.1",
+          "opponent": "Alavés",
+          "score": "0-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "esp.1",
+          "opponent": "Getafe",
+          "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "77'"
+        },
+        {
+          "date": "2026-10-26",
+          "leagueCode": "esp.1",
+          "opponent": "Osasuna",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "esp.1",
+          "opponent": "Real Madrid",
+          "score": "4-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "esp.1",
+          "opponent": "Levante",
+          "score": "3-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "63'"
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "esp.1",
+          "opponent": "Barcelona",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-16",
+          "leagueCode": "esp.1",
+          "opponent": "Deportivo",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "279738",
+      "name": "Juan Iglesias",
+      "team": "Sevilla",
+      "pos": "RB",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
+      "matchesCount": 10,
+      "yellow10": 4,
+      "red10": 0,
+      "avgYellow": 0.4,
+      "cardRatePct": 40,
+      "fouls10": 17,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-16",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "esp.1",
+          "opponent": "Málaga",
+          "score": "6-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "esp.1",
+          "opponent": "Real Sociedad",
+          "score": "2-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "86'"
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "esp.1",
+          "opponent": "Alavés",
+          "score": "0-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "esp.1",
+          "opponent": "Getafe",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-26",
+          "leagueCode": "esp.1",
+          "opponent": "Osasuna",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "esp.1",
+          "opponent": "Real Madrid",
+          "score": "4-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "69'"
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "esp.1",
+          "opponent": "Levante",
+          "score": "3-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+6'"
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "esp.1",
+          "opponent": "Barcelona",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-16",
+          "leagueCode": "esp.1",
+          "opponent": "Deportivo",
+          "score": "0-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+6'"
+        }
+      ]
+    },
+    {
       "id": "264175",
       "name": "Alejandro Catena",
       "team": "Osasuna",
@@ -5735,222 +5852,6 @@
       ]
     },
     {
-      "id": "332246",
-      "name": "Andrés Castrín",
-      "team": "Sevilla",
-      "pos": "CD-R",
-      "leagueCode": "esp.1",
-      "leagueName": "لالیگا اسپانیا",
-      "matchesCount": 10,
-      "yellow10": 4,
-      "red10": 0,
-      "avgYellow": 0.4,
-      "cardRatePct": 40,
-      "fouls10": 8,
-      "latestDate": "2026-11-29",
-      "oldestDate": "2026-09-11",
-      "last10": [
-        {
-          "date": "2026-11-29",
-          "leagueCode": "esp.1",
-          "opponent": "Real Sociedad",
-          "score": "2-4",
-          "yc": 1,
-          "rc": 0,
-          "minute": "86'"
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "61'"
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "esp.1",
-          "opponent": "Alavés",
-          "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "esp.1",
-          "opponent": "Getafe",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "77'"
-        },
-        {
-          "date": "2026-10-26",
-          "leagueCode": "esp.1",
-          "opponent": "Osasuna",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "esp.1",
-          "opponent": "Real Madrid",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-12",
-          "leagueCode": "esp.1",
-          "opponent": "Levante",
-          "score": "3-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "63'"
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "esp.1",
-          "opponent": "Barcelona",
-          "score": "1-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-16",
-          "leagueCode": "esp.1",
-          "opponent": "Deportivo",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-11",
-          "leagueCode": "esp.1",
-          "opponent": "Valencia",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "279738",
-      "name": "Juan Iglesias",
-      "team": "Sevilla",
-      "pos": "RB",
-      "leagueCode": "esp.1",
-      "leagueName": "لالیگا اسپانیا",
-      "matchesCount": 10,
-      "yellow10": 4,
-      "red10": 0,
-      "avgYellow": 0.4,
-      "cardRatePct": 40,
-      "fouls10": 17,
-      "latestDate": "2026-11-29",
-      "oldestDate": "2026-09-11",
-      "last10": [
-        {
-          "date": "2026-11-29",
-          "leagueCode": "esp.1",
-          "opponent": "Real Sociedad",
-          "score": "2-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "86'"
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "esp.1",
-          "opponent": "Alavés",
-          "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "esp.1",
-          "opponent": "Getafe",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-26",
-          "leagueCode": "esp.1",
-          "opponent": "Osasuna",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "esp.1",
-          "opponent": "Real Madrid",
-          "score": "4-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "69'"
-        },
-        {
-          "date": "2026-10-12",
-          "leagueCode": "esp.1",
-          "opponent": "Levante",
-          "score": "3-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+6'"
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "esp.1",
-          "opponent": "Barcelona",
-          "score": "1-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-16",
-          "leagueCode": "esp.1",
-          "opponent": "Deportivo",
-          "score": "0-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+6'"
-        },
-        {
-          "date": "2026-09-11",
-          "leagueCode": "esp.1",
-          "opponent": "Valencia",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "276652",
       "name": "Sergio Camello",
       "team": "Rayo Vallecano",
@@ -6055,6 +5956,114 @@
           "yc": 1,
           "rc": 0,
           "minute": "39'"
+        }
+      ]
+    },
+    {
+      "id": "170663",
+      "name": "Juan Jesus",
+      "team": "Venezia",
+      "pos": "CD-L",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 10,
+      "yellow10": 4,
+      "red10": 0,
+      "avgYellow": 0.4,
+      "cardRatePct": 40,
+      "fouls10": 11,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-19",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Sassuolo",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-27",
+          "leagueCode": "ita.1",
+          "opponent": "Bologna",
+          "score": "0-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "15'"
+        },
+        {
+          "date": "2026-11-22",
+          "leagueCode": "ita.1",
+          "opponent": "Juventus",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "ita.1",
+          "opponent": "Udinese",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "ita.1",
+          "opponent": "Como",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "41'"
+        },
+        {
+          "date": "2026-10-28",
+          "leagueCode": "ita.1",
+          "opponent": "Inter Milan",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "ita.1",
+          "opponent": "Genoa",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-17",
+          "leagueCode": "ita.1",
+          "opponent": "Napoli",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "ita.1",
+          "opponent": "Atalanta",
+          "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "42'"
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "ita.1",
+          "opponent": "Lazio",
+          "score": "0-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "59'"
         }
       ]
     },
@@ -6487,114 +6496,6 @@
           "yc": 1,
           "rc": 0,
           "minute": "90'"
-        }
-      ]
-    },
-    {
-      "id": "170663",
-      "name": "Juan Jesus",
-      "team": "Venezia",
-      "pos": "CD-L",
-      "leagueCode": "ita.1",
-      "leagueName": "سری آ ایتالیا",
-      "matchesCount": 10,
-      "yellow10": 4,
-      "red10": 0,
-      "avgYellow": 0.4,
-      "cardRatePct": 40,
-      "fouls10": 10,
-      "latestDate": "2026-11-27",
-      "oldestDate": "2026-09-11",
-      "last10": [
-        {
-          "date": "2026-11-27",
-          "leagueCode": "ita.1",
-          "opponent": "Bologna",
-          "score": "0-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "15'"
-        },
-        {
-          "date": "2026-11-22",
-          "leagueCode": "ita.1",
-          "opponent": "Juventus",
-          "score": "4-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "ita.1",
-          "opponent": "Udinese",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "ita.1",
-          "opponent": "Como",
-          "score": "1-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "41'"
-        },
-        {
-          "date": "2026-10-28",
-          "leagueCode": "ita.1",
-          "opponent": "Inter Milan",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "ita.1",
-          "opponent": "Genoa",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-17",
-          "leagueCode": "ita.1",
-          "opponent": "Napoli",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-12",
-          "leagueCode": "ita.1",
-          "opponent": "Atalanta",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "42'"
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "ita.1",
-          "opponent": "Lazio",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "59'"
-        },
-        {
-          "date": "2026-09-11",
-          "leagueCode": "ita.1",
-          "opponent": "Fiorentina",
-          "score": "2-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
         }
       ]
     },
@@ -7733,69 +7634,6 @@
       ]
     },
     {
-      "id": "262481",
-      "name": "Luca Ranieri",
-      "team": "Fiorentina",
-      "pos": "CD-L",
-      "leagueCode": "ita.1",
-      "leagueName": "سری آ ایتالیا",
-      "matchesCount": 5,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.6,
-      "cardRatePct": 60,
-      "fouls10": 7,
-      "latestDate": "2026-11-29",
-      "oldestDate": "2026-09-11",
-      "last10": [
-        {
-          "date": "2026-11-29",
-          "leagueCode": "ita.1",
-          "opponent": "Udinese",
-          "score": "1-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "60'"
-        },
-        {
-          "date": "2026-11-23",
-          "leagueCode": "ita.1",
-          "opponent": "Monza",
-          "score": "3-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "ita.1",
-          "opponent": "Genoa",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "15'"
-        },
-        {
-          "date": "2026-09-20",
-          "leagueCode": "ita.1",
-          "opponent": "Napoli",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "62'"
-        },
-        {
-          "date": "2026-09-11",
-          "leagueCode": "ita.1",
-          "opponent": "Venezia",
-          "score": "2-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "415376",
       "name": "Shafiq Nandja",
       "team": "Hamburg SV",
@@ -8192,6 +8030,78 @@
       ]
     },
     {
+      "id": "262481",
+      "name": "Luca Ranieri",
+      "team": "Fiorentina",
+      "pos": "CD-L",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 6,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.5,
+      "cardRatePct": 50,
+      "fouls10": 8,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-11",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Cagliari",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "ita.1",
+          "opponent": "Udinese",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "60'"
+        },
+        {
+          "date": "2026-11-23",
+          "leagueCode": "ita.1",
+          "opponent": "Monza",
+          "score": "3-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "ita.1",
+          "opponent": "Genoa",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "15'"
+        },
+        {
+          "date": "2026-09-20",
+          "leagueCode": "ita.1",
+          "opponent": "Napoli",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "62'"
+        },
+        {
+          "date": "2026-09-11",
+          "leagueCode": "ita.1",
+          "opponent": "Venezia",
+          "score": "2-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
       "id": "233499",
       "name": "Felix Uduokhai",
       "team": "1. FC Union Berlin",
@@ -8341,6 +8251,87 @@
           "yc": 0,
           "rc": 0,
           "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "222300",
+      "name": "Sasa Lukic",
+      "team": "Ipswich Town",
+      "pos": "CM-L",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 7,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.43,
+      "cardRatePct": 43,
+      "fouls10": 16,
+      "latestDate": "2026-12-05",
+      "oldestDate": "2026-09-12",
+      "last10": [
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Leeds",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "71'"
+        },
+        {
+          "date": "2026-12-01",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-28",
+          "leagueCode": "eng.1",
+          "opponent": "Ipswich",
+          "score": "2-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'"
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "eng.1",
+          "opponent": "Ipswich",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "eng.1",
+          "opponent": "Everton",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "70'"
         }
       ]
     },
@@ -8588,96 +8579,6 @@
       ]
     },
     {
-      "id": "222300",
-      "name": "Sasa Lukic",
-      "team": "Ipswich Town",
-      "pos": "CM-L",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 8,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.38,
-      "cardRatePct": 38,
-      "fouls10": 17,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "71'"
-        },
-        {
-          "date": "2026-12-01",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-28",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "2-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'"
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "70'"
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "356044",
       "name": "Ayden Heaven",
       "team": "Manchester United",
@@ -8858,6 +8759,96 @@
       ]
     },
     {
+      "id": "359912",
+      "name": "Facundo Bernal",
+      "team": "Real Betis",
+      "pos": "LM",
+      "leagueCode": "uefa.champions",
+      "leagueName": "لیگ قهرمانان اروپا",
+      "matchesCount": 8,
+      "yellow10": 3,
+      "red10": 1,
+      "avgYellow": 0.38,
+      "cardRatePct": 38,
+      "fouls10": 10,
+      "latestDate": "2026-11-24",
+      "oldestDate": "2026-09-08",
+      "last10": [
+        {
+          "date": "2026-11-24",
+          "leagueCode": "uefa.champions",
+          "opponent": "S Bratislava",
+          "score": "0-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "7'"
+        },
+        {
+          "date": "2026-11-04",
+          "leagueCode": "uefa.champions",
+          "opponent": "Dortmund",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-17",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "2-5",
+          "yc": 1,
+          "rc": 1,
+          "minute": "53',54'"
+        },
+        {
+          "date": "2026-10-14",
+          "leagueCode": "uefa.champions",
+          "opponent": "Betis",
+          "score": "3-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-20",
+          "leagueCode": "esp.1",
+          "opponent": "Deportivo",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-17",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-14",
+          "leagueCode": "esp.1",
+          "opponent": "Villarreal",
+          "score": "1-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-08",
+          "leagueCode": "uefa.champions",
+          "opponent": "Lille",
+          "score": "2-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "61'"
+        }
+      ]
+    },
+    {
       "id": "341707",
       "name": "Zento Uno",
       "team": "Borussia Mönchengladbach",
@@ -8948,6 +8939,96 @@
       ]
     },
     {
+      "id": "403528",
+      "name": "Paul Okon-Engstler",
+      "team": "FC Cologne",
+      "pos": "CM-L",
+      "leagueCode": "ger.1",
+      "leagueName": "بوندس‌لیگا آلمان",
+      "matchesCount": 8,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.38,
+      "cardRatePct": 38,
+      "fouls10": 9,
+      "latestDate": "2026-12-05",
+      "oldestDate": "2026-09-12",
+      "last10": [
+        {
+          "date": "2026-12-05",
+          "leagueCode": "ger.1",
+          "opponent": "Augsburg",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-28",
+          "leagueCode": "ger.1",
+          "opponent": "Cologne",
+          "score": "5-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-20",
+          "leagueCode": "ger.1",
+          "opponent": "Bayern",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "56'"
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "ger.1",
+          "opponent": "Cologne",
+          "score": "1-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "ger.1",
+          "opponent": "Union Berlin",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "53'"
+        },
+        {
+          "date": "2026-10-24",
+          "leagueCode": "ger.1",
+          "opponent": "Cologne",
+          "score": "0-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-16",
+          "leagueCode": "ger.1",
+          "opponent": "Frankfurt",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "ger.1",
+          "opponent": "Cologne",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+2'"
+        }
+      ]
+    },
+    {
       "id": "190806",
       "name": "Przemyslaw Frankowski",
       "team": "Stade Rennais",
@@ -9034,96 +9115,6 @@
           "yc": 0,
           "rc": 0,
           "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "379070",
-      "name": "Rayan Mandengue",
-      "team": "AJ Auxerre",
-      "pos": "LB",
-      "leagueCode": "fra.1",
-      "leagueName": "لیگ ۱ فرانسه",
-      "matchesCount": 8,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.38,
-      "cardRatePct": 38,
-      "fouls10": 8,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "fra.1",
-          "opponent": "Lille",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "32'"
-        },
-        {
-          "date": "2026-11-29",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "50'"
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "fra.1",
-          "opponent": "Strasbourg",
-          "score": "5-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-20",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "fra.1",
-          "opponent": "Lyon",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "68'"
         }
       ]
     },
@@ -9722,105 +9713,6 @@
       ]
     },
     {
-      "id": "365821",
-      "name": "Isaac Romero",
-      "team": "Sevilla",
-      "pos": "SUB",
-      "leagueCode": "esp.1",
-      "leagueName": "لالیگا اسپانیا",
-      "matchesCount": 9,
-      "yellow10": 3,
-      "red10": 1,
-      "avgYellow": 0.33,
-      "cardRatePct": 33,
-      "fouls10": 9,
-      "latestDate": "2026-11-29",
-      "oldestDate": "2026-09-11",
-      "last10": [
-        {
-          "date": "2026-11-29",
-          "leagueCode": "esp.1",
-          "opponent": "Real Sociedad",
-          "score": "2-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "esp.1",
-          "opponent": "Alavés",
-          "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "esp.1",
-          "opponent": "Getafe",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-26",
-          "leagueCode": "esp.1",
-          "opponent": "Osasuna",
-          "score": "2-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "55'"
-        },
-        {
-          "date": "2026-10-12",
-          "leagueCode": "esp.1",
-          "opponent": "Levante",
-          "score": "3-3",
-          "yc": 1,
-          "rc": 1,
-          "minute": "90'+2',90'+6'"
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "esp.1",
-          "opponent": "Barcelona",
-          "score": "1-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-16",
-          "leagueCode": "esp.1",
-          "opponent": "Deportivo",
-          "score": "0-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+4'"
-        },
-        {
-          "date": "2026-09-11",
-          "leagueCode": "esp.1",
-          "opponent": "Valencia",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "324098",
       "name": "Carlos Dotor",
       "team": "Málaga",
@@ -10118,105 +10010,6 @@
       ]
     },
     {
-      "id": "403528",
-      "name": "Paul Okon-Engstler",
-      "team": "FC Cologne",
-      "pos": "CM-L",
-      "leagueCode": "ger.1",
-      "leagueName": "بوندس‌لیگا آلمان",
-      "matchesCount": 9,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.33,
-      "cardRatePct": 33,
-      "fouls10": 10,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "ger.1",
-          "opponent": "Augsburg",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-28",
-          "leagueCode": "ger.1",
-          "opponent": "Cologne",
-          "score": "5-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-20",
-          "leagueCode": "ger.1",
-          "opponent": "Bayern",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "56'"
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "ger.1",
-          "opponent": "Cologne",
-          "score": "1-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "ger.1",
-          "opponent": "Union Berlin",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "53'"
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "ger.1",
-          "opponent": "Cologne",
-          "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-16",
-          "leagueCode": "ger.1",
-          "opponent": "Frankfurt",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "ger.1",
-          "opponent": "Cologne",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+2'"
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "ger.1",
-          "opponent": "Stuttgart",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "249663",
       "name": "Facundo Medina",
       "team": "Bayer Leverkusen",
@@ -10309,6 +10102,105 @@
           "leagueCode": "ger.1",
           "opponent": "Leverkusen",
           "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "333310",
+      "name": "Ernest Nuamah",
+      "team": "Lyon",
+      "pos": "RF",
+      "leagueCode": "fra.1",
+      "leagueName": "لیگ ۱ فرانسه",
+      "matchesCount": 9,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.33,
+      "cardRatePct": 33,
+      "fouls10": 5,
+      "latestDate": "2026-12-06",
+      "oldestDate": "2026-09-12",
+      "last10": [
+        {
+          "date": "2026-12-06",
+          "leagueCode": "fra.1",
+          "opponent": "Troyes",
+          "score": "1-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "76'"
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "1-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "64'"
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "fra.1",
+          "opponent": "Lille",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "fra.1",
+          "opponent": "Brest",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "fra.1",
+          "opponent": "Angers",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-26",
+          "leagueCode": "fra.1",
+          "opponent": "PSG",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "74'"
+        },
+        {
+          "date": "2026-10-09",
+          "leagueCode": "fra.1",
+          "opponent": "Lens",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "fra.1",
+          "opponent": "Rennes",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "fra.1",
+          "opponent": "Paris FC",
+          "score": "0-0",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -10411,6 +10303,105 @@
           "yc": 0,
           "rc": 0,
           "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "323722",
+      "name": "Kévin Danois",
+      "team": "AJ Auxerre",
+      "pos": "CF-L",
+      "leagueCode": "fra.1",
+      "leagueName": "لیگ ۱ فرانسه",
+      "matchesCount": 9,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.33,
+      "cardRatePct": 33,
+      "fouls10": 15,
+      "latestDate": "2026-11-29",
+      "oldestDate": "2026-09-12",
+      "last10": [
+        {
+          "date": "2026-11-29",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "0-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "88'"
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "fra.1",
+          "opponent": "Strasbourg",
+          "score": "5-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "69'"
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "fra.1",
+          "opponent": "Le Havre AC",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-11",
+          "leagueCode": "fra.1",
+          "opponent": "Rennes",
+          "score": "4-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-20",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "44'"
         }
       ]
     },
@@ -13115,6 +13106,546 @@
       ]
     },
     {
+      "id": "334163",
+      "name": "Enrique Salas",
+      "team": "Sevilla",
+      "pos": "CD-L",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 15,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-11",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "esp.1",
+          "opponent": "Málaga",
+          "score": "6-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "esp.1",
+          "opponent": "Real Sociedad",
+          "score": "2-4",
+          "yc": 1,
+          "rc": 0,
+          "minute": "44'"
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "18'"
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "esp.1",
+          "opponent": "Alavés",
+          "score": "0-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "esp.1",
+          "opponent": "Getafe",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-26",
+          "leagueCode": "esp.1",
+          "opponent": "Osasuna",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "esp.1",
+          "opponent": "Real Madrid",
+          "score": "4-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "esp.1",
+          "opponent": "Levante",
+          "score": "3-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-16",
+          "leagueCode": "esp.1",
+          "opponent": "Deportivo",
+          "score": "0-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "65'"
+        },
+        {
+          "date": "2026-09-11",
+          "leagueCode": "esp.1",
+          "opponent": "Valencia",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "282289",
+      "name": "Lucien Agoumé",
+      "team": "Sevilla",
+      "pos": "LM",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 18,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-16",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "esp.1",
+          "opponent": "Málaga",
+          "score": "6-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "esp.1",
+          "opponent": "Real Sociedad",
+          "score": "2-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "15'"
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "esp.1",
+          "opponent": "Alavés",
+          "score": "0-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "esp.1",
+          "opponent": "Getafe",
+          "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "77'"
+        },
+        {
+          "date": "2026-10-26",
+          "leagueCode": "esp.1",
+          "opponent": "Osasuna",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "esp.1",
+          "opponent": "Real Madrid",
+          "score": "4-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "esp.1",
+          "opponent": "Levante",
+          "score": "3-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "esp.1",
+          "opponent": "Barcelona",
+          "score": "1-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "80'"
+        },
+        {
+          "date": "2026-09-16",
+          "leagueCode": "esp.1",
+          "opponent": "Deportivo",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "365821",
+      "name": "Isaac Romero",
+      "team": "Sevilla",
+      "pos": "SUB",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 1,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 11,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-11",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "esp.1",
+          "opponent": "Málaga",
+          "score": "6-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "esp.1",
+          "opponent": "Real Sociedad",
+          "score": "2-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "esp.1",
+          "opponent": "Alavés",
+          "score": "0-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "esp.1",
+          "opponent": "Getafe",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-26",
+          "leagueCode": "esp.1",
+          "opponent": "Osasuna",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "55'"
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "esp.1",
+          "opponent": "Levante",
+          "score": "3-3",
+          "yc": 1,
+          "rc": 1,
+          "minute": "90'+2',90'+6'"
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "esp.1",
+          "opponent": "Barcelona",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-16",
+          "leagueCode": "esp.1",
+          "opponent": "Deportivo",
+          "score": "0-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+4'"
+        },
+        {
+          "date": "2026-09-11",
+          "leagueCode": "esp.1",
+          "opponent": "Valencia",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "331785",
+      "name": "Carlos Puga",
+      "team": "Málaga",
+      "pos": "CD-R",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 8,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-06",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "esp.1",
+          "opponent": "Sevilla",
+          "score": "6-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "59'"
+        },
+        {
+          "date": "2026-11-28",
+          "leagueCode": "esp.1",
+          "opponent": "Athletic",
+          "score": "3-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-22",
+          "leagueCode": "esp.1",
+          "opponent": "Osasuna",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-23",
+          "leagueCode": "esp.1",
+          "opponent": "Alavés",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "esp.1",
+          "opponent": "Real Sociedad",
+          "score": "2-5",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-09",
+          "leagueCode": "esp.1",
+          "opponent": "Espanyol",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "28'"
+        },
+        {
+          "date": "2026-09-17",
+          "leagueCode": "esp.1",
+          "opponent": "Villarreal",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-13",
+          "leagueCode": "esp.1",
+          "opponent": "Celta Vigo",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-06",
+          "leagueCode": "esp.1",
+          "opponent": "Levante",
+          "score": "0-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+2'"
+        }
+      ]
+    },
+    {
+      "id": "297828",
+      "name": "David Larrubia",
+      "team": "Málaga",
+      "pos": "RM",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 16,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-17",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "esp.1",
+          "opponent": "Sevilla",
+          "score": "6-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-28",
+          "leagueCode": "esp.1",
+          "opponent": "Athletic",
+          "score": "3-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-22",
+          "leagueCode": "esp.1",
+          "opponent": "Osasuna",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "esp.1",
+          "opponent": "Racing",
+          "score": "1-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "20'"
+        },
+        {
+          "date": "2026-10-23",
+          "leagueCode": "esp.1",
+          "opponent": "Alavés",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "esp.1",
+          "opponent": "Real Sociedad",
+          "score": "2-5",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-09",
+          "leagueCode": "esp.1",
+          "opponent": "Espanyol",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-20",
+          "leagueCode": "esp.1",
+          "opponent": "Getafe",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "45'+5'"
+        },
+        {
+          "date": "2026-09-17",
+          "leagueCode": "esp.1",
+          "opponent": "Villarreal",
+          "score": "1-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "68'"
+        }
+      ]
+    },
+    {
       "id": "286176",
       "name": "Jon Moncayola",
       "team": "Osasuna",
@@ -15815,323 +16346,431 @@
       ]
     },
     {
-      "id": "334163",
-      "name": "Enrique Salas",
-      "team": "Sevilla",
-      "pos": "CD-L",
-      "leagueCode": "esp.1",
-      "leagueName": "لالیگا اسپانیا",
+      "id": "186457",
+      "name": "Matías Moreno",
+      "team": "Venezia",
+      "pos": "CD",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
       "matchesCount": 10,
       "yellow10": 3,
       "red10": 0,
       "avgYellow": 0.3,
       "cardRatePct": 30,
-      "fouls10": 15,
-      "latestDate": "2026-11-29",
-      "oldestDate": "2026-09-06",
+      "fouls10": 12,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-19",
       "last10": [
         {
-          "date": "2026-11-29",
-          "leagueCode": "esp.1",
-          "opponent": "Real Sociedad",
-          "score": "2-4",
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Sassuolo",
+          "score": "2-1",
           "yc": 1,
           "rc": 0,
-          "minute": "44'"
+          "minute": "45'"
         },
         {
-          "date": "2026-11-21",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "18'"
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "esp.1",
-          "opponent": "Alavés",
+          "date": "2026-11-27",
+          "leagueCode": "ita.1",
+          "opponent": "Bologna",
           "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "esp.1",
-          "opponent": "Getafe",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-26",
-          "leagueCode": "esp.1",
-          "opponent": "Osasuna",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "esp.1",
-          "opponent": "Real Madrid",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-12",
-          "leagueCode": "esp.1",
-          "opponent": "Levante",
-          "score": "3-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-16",
-          "leagueCode": "esp.1",
-          "opponent": "Deportivo",
-          "score": "0-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "65'"
-        },
-        {
-          "date": "2026-09-11",
-          "leagueCode": "esp.1",
-          "opponent": "Valencia",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-06",
-          "leagueCode": "esp.1",
-          "opponent": "Espanyol",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "282289",
-      "name": "Lucien Agoumé",
-      "team": "Sevilla",
-      "pos": "LM",
-      "leagueCode": "esp.1",
-      "leagueName": "لالیگا اسپانیا",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 16,
-      "latestDate": "2026-11-29",
-      "oldestDate": "2026-09-11",
-      "last10": [
-        {
-          "date": "2026-11-29",
-          "leagueCode": "esp.1",
-          "opponent": "Real Sociedad",
-          "score": "2-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "15'"
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "esp.1",
-          "opponent": "Alavés",
-          "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "esp.1",
-          "opponent": "Getafe",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "77'"
-        },
-        {
-          "date": "2026-10-26",
-          "leagueCode": "esp.1",
-          "opponent": "Osasuna",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "esp.1",
-          "opponent": "Real Madrid",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-12",
-          "leagueCode": "esp.1",
-          "opponent": "Levante",
-          "score": "3-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "esp.1",
-          "opponent": "Barcelona",
-          "score": "1-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "80'"
-        },
-        {
-          "date": "2026-09-16",
-          "leagueCode": "esp.1",
-          "opponent": "Deportivo",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-11",
-          "leagueCode": "esp.1",
-          "opponent": "Valencia",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "297828",
-      "name": "David Larrubia",
-      "team": "Málaga",
-      "pos": "AM-R",
-      "leagueCode": "esp.1",
-      "leagueName": "لالیگا اسپانیا",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 15,
-      "latestDate": "2026-11-28",
-      "oldestDate": "2026-09-13",
-      "last10": [
-        {
-          "date": "2026-11-28",
-          "leagueCode": "esp.1",
-          "opponent": "Athletic",
-          "score": "3-4",
           "yc": 0,
           "rc": 0,
           "minute": ""
         },
         {
           "date": "2026-11-22",
-          "leagueCode": "esp.1",
-          "opponent": "Osasuna",
+          "leagueCode": "ita.1",
+          "opponent": "Juventus",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "ita.1",
+          "opponent": "Udinese",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "ita.1",
+          "opponent": "Como",
           "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-28",
+          "leagueCode": "ita.1",
+          "opponent": "Inter Milan",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "ita.1",
+          "opponent": "Genoa",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-17",
+          "leagueCode": "ita.1",
+          "opponent": "Napoli",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "ita.1",
+          "opponent": "Atalanta",
+          "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "18'"
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "ita.1",
+          "opponent": "Lazio",
+          "score": "0-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+2'"
+        }
+      ]
+    },
+    {
+      "id": "276636",
+      "name": "Enrique Perez",
+      "team": "Venezia",
+      "pos": "CM-R",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 20,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-19",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Sassuolo",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "49'"
+        },
+        {
+          "date": "2026-11-27",
+          "leagueCode": "ita.1",
+          "opponent": "Bologna",
+          "score": "0-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-22",
+          "leagueCode": "ita.1",
+          "opponent": "Juventus",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "ita.1",
+          "opponent": "Udinese",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "ita.1",
+          "opponent": "Como",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-28",
+          "leagueCode": "ita.1",
+          "opponent": "Inter Milan",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "ita.1",
+          "opponent": "Genoa",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-17",
+          "leagueCode": "ita.1",
+          "opponent": "Napoli",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "80'"
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "ita.1",
+          "opponent": "Atalanta",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "ita.1",
+          "opponent": "Lazio",
+          "score": "0-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "29'"
+        }
+      ]
+    },
+    {
+      "id": "361506",
+      "name": "Juan Rodríguez",
+      "team": "Cagliari",
+      "pos": "CD-L",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 13,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-19",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Fiorentina",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-30",
+          "leagueCode": "ita.1",
+          "opponent": "Milan",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "ita.1",
+          "opponent": "Como",
+          "score": "2-0",
           "yc": 0,
           "rc": 0,
           "minute": ""
         },
         {
           "date": "2026-11-07",
-          "leagueCode": "esp.1",
-          "opponent": "Racing",
-          "score": "1-2",
+          "leagueCode": "ita.1",
+          "opponent": "Frosinone",
+          "score": "1-0",
           "yc": 0,
           "rc": 0,
           "minute": ""
         },
         {
-          "date": "2026-10-31",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
+          "date": "2026-11-01",
+          "leagueCode": "ita.1",
+          "opponent": "Lazio",
           "score": "2-1",
           "yc": 1,
           "rc": 0,
-          "minute": "20'"
+          "minute": "66'"
         },
         {
-          "date": "2026-10-23",
-          "leagueCode": "esp.1",
-          "opponent": "Alavés",
+          "date": "2026-10-27",
+          "leagueCode": "ita.1",
+          "opponent": "AS Roma",
+          "score": "4-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+4'"
+        },
+        {
+          "date": "2026-10-24",
+          "leagueCode": "ita.1",
+          "opponent": "Bologna",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-19",
+          "leagueCode": "ita.1",
+          "opponent": "Monza",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-11",
+          "leagueCode": "ita.1",
+          "opponent": "Juventus",
           "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "45'+1'"
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "ita.1",
+          "opponent": "Udinese",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "186437",
+      "name": "Alessandro Deiola",
+      "team": "Cagliari",
+      "pos": "CD-R",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 9,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-19",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Fiorentina",
+          "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "52'"
+        },
+        {
+          "date": "2026-11-30",
+          "leagueCode": "ita.1",
+          "opponent": "Milan",
+          "score": "0-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
         },
         {
-          "date": "2026-10-18",
-          "leagueCode": "esp.1",
-          "opponent": "Real Sociedad",
-          "score": "2-5",
+          "date": "2026-11-21",
+          "leagueCode": "ita.1",
+          "opponent": "Como",
+          "score": "2-0",
           "yc": 0,
           "rc": 0,
           "minute": ""
         },
         {
-          "date": "2026-10-09",
-          "leagueCode": "esp.1",
-          "opponent": "Espanyol",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-20",
-          "leagueCode": "esp.1",
-          "opponent": "Getafe",
+          "date": "2026-11-07",
+          "leagueCode": "ita.1",
+          "opponent": "Frosinone",
           "score": "1-0",
-          "yc": 1,
+          "yc": 0,
           "rc": 0,
-          "minute": "45'+5'"
+          "minute": ""
         },
         {
-          "date": "2026-09-17",
-          "leagueCode": "esp.1",
-          "opponent": "Villarreal",
-          "score": "1-3",
-          "yc": 1,
+          "date": "2026-11-01",
+          "leagueCode": "ita.1",
+          "opponent": "Lazio",
+          "score": "2-1",
+          "yc": 0,
           "rc": 0,
-          "minute": "68'"
+          "minute": ""
         },
         {
-          "date": "2026-09-13",
-          "leagueCode": "esp.1",
-          "opponent": "Celta Vigo",
+          "date": "2026-10-27",
+          "leagueCode": "ita.1",
+          "opponent": "AS Roma",
+          "score": "4-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-24",
+          "leagueCode": "ita.1",
+          "opponent": "Bologna",
+          "score": "0-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "77'"
+        },
+        {
+          "date": "2026-10-19",
+          "leagueCode": "ita.1",
+          "opponent": "Monza",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-11",
+          "leagueCode": "ita.1",
+          "opponent": "Juventus",
           "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "83'"
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "ita.1",
+          "opponent": "Udinese",
+          "score": "0-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -17644,114 +18283,6 @@
           "leagueCode": "ita.1",
           "opponent": "Como",
           "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "361506",
-      "name": "Juan Rodríguez",
-      "team": "Cagliari",
-      "pos": "CD-L",
-      "leagueCode": "ita.1",
-      "leagueName": "سری آ ایتالیا",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 13,
-      "latestDate": "2026-11-30",
-      "oldestDate": "2026-09-12",
-      "last10": [
-        {
-          "date": "2026-11-30",
-          "leagueCode": "ita.1",
-          "opponent": "Milan",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "ita.1",
-          "opponent": "Como",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "ita.1",
-          "opponent": "Frosinone",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "ita.1",
-          "opponent": "Lazio",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "66'"
-        },
-        {
-          "date": "2026-10-27",
-          "leagueCode": "ita.1",
-          "opponent": "AS Roma",
-          "score": "4-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+4'"
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "ita.1",
-          "opponent": "Bologna",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-19",
-          "leagueCode": "ita.1",
-          "opponent": "Monza",
-          "score": "4-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "ita.1",
-          "opponent": "Juventus",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "45'+1'"
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "ita.1",
-          "opponent": "Udinese",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "ita.1",
-          "opponent": "Atalanta",
-          "score": "1-2",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -20351,114 +20882,6 @@
       ]
     },
     {
-      "id": "333310",
-      "name": "Ernest Nuamah",
-      "team": "Lyon",
-      "pos": "RF",
-      "leagueCode": "fra.1",
-      "leagueName": "لیگ ۱ فرانسه",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 8,
-      "latestDate": "2026-12-06",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-12-06",
-          "leagueCode": "fra.1",
-          "opponent": "Troyes",
-          "score": "1-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "76'"
-        },
-        {
-          "date": "2026-11-29",
-          "leagueCode": "fra.1",
-          "opponent": "Monaco",
-          "score": "1-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "64'"
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "fra.1",
-          "opponent": "Lille",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "fra.1",
-          "opponent": "Brest",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "fra.1",
-          "opponent": "Angers",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-26",
-          "leagueCode": "fra.1",
-          "opponent": "PSG",
-          "score": "2-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "74'"
-        },
-        {
-          "date": "2026-10-09",
-          "leagueCode": "fra.1",
-          "opponent": "Lens",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "fra.1",
-          "opponent": "Rennes",
-          "score": "4-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "fra.1",
-          "opponent": "Paris FC",
-          "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "173266",
       "name": "Adrien Thomasson",
       "team": "Stade Rennais",
@@ -22187,114 +22610,6 @@
       ]
     },
     {
-      "id": "323722",
-      "name": "Kévin Danois",
-      "team": "AJ Auxerre",
-      "pos": "CF-L",
-      "leagueCode": "fra.1",
-      "leagueName": "لیگ ۱ فرانسه",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 17,
-      "latestDate": "2026-11-29",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-11-29",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "fra.1",
-          "opponent": "Monaco",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "0-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "88'"
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "fra.1",
-          "opponent": "Strasbourg",
-          "score": "5-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "69'"
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "fra.1",
-          "opponent": "Le Havre AC",
-          "score": "1-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "fra.1",
-          "opponent": "Rennes",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-20",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "1-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "44'"
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "fra.1",
-          "opponent": "Lyon",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "329484",
       "name": "Samson Baidoo",
       "team": "Lens",
@@ -22511,6 +22826,42 @@
       ]
     },
     {
+      "id": "264484",
+      "name": "Gideon Mensah",
+      "team": "FC Cologne",
+      "pos": "LB",
+      "leagueCode": "ger.1",
+      "leagueName": "بوندس‌لیگا آلمان",
+      "matchesCount": 2,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 1.0,
+      "cardRatePct": 100,
+      "fouls10": 4,
+      "latestDate": "2026-09-19",
+      "oldestDate": "2026-09-12",
+      "last10": [
+        {
+          "date": "2026-09-19",
+          "leagueCode": "ger.1",
+          "opponent": "Hamburg",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "54'"
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "ger.1",
+          "opponent": "Cologne",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "86'"
+        }
+      ]
+    },
+    {
       "id": "215401",
       "name": "Omar Alderete",
       "team": "Sunderland",
@@ -22556,89 +22907,44 @@
       ]
     },
     {
-      "id": "411232",
-      "name": "Nicola Grandu",
-      "team": "Cagliari",
-      "pos": "SUB",
-      "leagueCode": "ita.1",
-      "leagueName": "سری آ ایتالیا",
+      "id": "350947",
+      "name": "Diego Murillo",
+      "team": "Málaga",
+      "pos": "CD",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
       "matchesCount": 3,
       "yellow10": 2,
       "red10": 0,
       "avgYellow": 0.67,
       "cardRatePct": 67,
-      "fouls10": 2,
-      "latestDate": "2026-11-30",
-      "oldestDate": "2026-11-07",
+      "fouls10": 3,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-11-22",
       "last10": [
         {
-          "date": "2026-11-30",
-          "leagueCode": "ita.1",
-          "opponent": "Milan",
-          "score": "0-1",
+          "date": "2026-12-07",
+          "leagueCode": "esp.1",
+          "opponent": "Sevilla",
+          "score": "6-1",
           "yc": 1,
           "rc": 0,
-          "minute": "90'+1'"
+          "minute": "55'"
         },
         {
-          "date": "2026-11-21",
-          "leagueCode": "ita.1",
-          "opponent": "Como",
-          "score": "2-0",
-          "yc": 0,
+          "date": "2026-11-28",
+          "leagueCode": "esp.1",
+          "opponent": "Athletic",
+          "score": "3-4",
+          "yc": 1,
           "rc": 0,
-          "minute": ""
+          "minute": "90'+2'"
         },
         {
-          "date": "2026-11-07",
-          "leagueCode": "ita.1",
-          "opponent": "Frosinone",
+          "date": "2026-11-22",
+          "leagueCode": "esp.1",
+          "opponent": "Osasuna",
           "score": "1-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "70'"
-        }
-      ]
-    },
-    {
-      "id": "264484",
-      "name": "Gideon Mensah",
-      "team": "FC Cologne",
-      "pos": "LB",
-      "leagueCode": "ger.1",
-      "leagueName": "بوندس‌لیگا آلمان",
-      "matchesCount": 3,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.67,
-      "cardRatePct": 67,
-      "fouls10": 5,
-      "latestDate": "2026-09-19",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-09-19",
-          "leagueCode": "ger.1",
-          "opponent": "Hamburg",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "54'"
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "ger.1",
-          "opponent": "Cologne",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "86'"
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "ger.1",
-          "opponent": "Stuttgart",
-          "score": "4-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -22948,6 +23254,60 @@
           "yc": 1,
           "rc": 0,
           "minute": "79'"
+        }
+      ]
+    },
+    {
+      "id": "411232",
+      "name": "Nicola Grandu",
+      "team": "Cagliari",
+      "pos": "SUB",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 4,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.5,
+      "cardRatePct": 50,
+      "fouls10": 2,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-11-07",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Fiorentina",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-30",
+          "leagueCode": "ita.1",
+          "opponent": "Milan",
+          "score": "0-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+1'"
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "ita.1",
+          "opponent": "Como",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "ita.1",
+          "opponent": "Frosinone",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "70'"
         }
       ]
     },
@@ -23627,69 +23987,6 @@
       ]
     },
     {
-      "id": "304213",
-      "name": "Arouna Sangante",
-      "team": "Sevilla",
-      "pos": "SUB",
-      "leagueCode": "esp.1",
-      "leagueName": "لالیگا اسپانیا",
-      "matchesCount": 5,
-      "yellow10": 2,
-      "red10": 1,
-      "avgYellow": 0.4,
-      "cardRatePct": 40,
-      "fouls10": 6,
-      "latestDate": "2026-11-29",
-      "oldestDate": "2026-09-06",
-      "last10": [
-        {
-          "date": "2026-11-29",
-          "leagueCode": "esp.1",
-          "opponent": "Real Sociedad",
-          "score": "2-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "esp.1",
-          "opponent": "Alavés",
-          "score": "0-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "47'"
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "esp.1",
-          "opponent": "Getafe",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "77'"
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "esp.1",
-          "opponent": "Barcelona",
-          "score": "1-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-06",
-          "leagueCode": "esp.1",
-          "opponent": "Espanyol",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 1,
-          "minute": "56'"
-        }
-      ]
-    },
-    {
       "id": "379032",
       "name": "Adam Aznou",
       "team": "Málaga",
@@ -23749,6 +24046,69 @@
           "yc": 1,
           "rc": 0,
           "minute": "89'"
+        }
+      ]
+    },
+    {
+      "id": "181530",
+      "name": "Diego Llorente",
+      "team": "Real Betis",
+      "pos": "CD-R",
+      "leagueCode": "uefa.champions",
+      "leagueName": "لیگ قهرمانان اروپا",
+      "matchesCount": 5,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.4,
+      "cardRatePct": 40,
+      "fouls10": 3,
+      "latestDate": "2026-11-24",
+      "oldestDate": "2026-10-11",
+      "last10": [
+        {
+          "date": "2026-11-24",
+          "leagueCode": "uefa.champions",
+          "opponent": "S Bratislava",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-04",
+          "leagueCode": "uefa.champions",
+          "opponent": "Dortmund",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "esp.1",
+          "opponent": "Celta Vigo",
+          "score": "0-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "43'"
+        },
+        {
+          "date": "2026-10-17",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "2-5",
+          "yc": 1,
+          "rc": 0,
+          "minute": "61'"
+        },
+        {
+          "date": "2026-10-11",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "5-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
         }
       ]
     },
@@ -25481,71 +25841,143 @@
       ]
     },
     {
-      "id": "181530",
-      "name": "Diego Llorente",
-      "team": "Real Betis",
-      "pos": "CD-R",
-      "leagueCode": "uefa.champions",
-      "leagueName": "لیگ قهرمانان اروپا",
+      "id": "304213",
+      "name": "Arouna Sangante",
+      "team": "Sevilla",
+      "pos": "SUB",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
       "matchesCount": 6,
       "yellow10": 2,
-      "red10": 0,
+      "red10": 1,
       "avgYellow": 0.33,
       "cardRatePct": 33,
-      "fouls10": 3,
-      "latestDate": "2026-11-24",
-      "oldestDate": "2026-09-04",
+      "fouls10": 7,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-06",
       "last10": [
         {
-          "date": "2026-11-24",
-          "leagueCode": "uefa.champions",
-          "opponent": "S Bratislava",
-          "score": "0-2",
+          "date": "2026-12-07",
+          "leagueCode": "esp.1",
+          "opponent": "Málaga",
+          "score": "6-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-11-29",
+          "leagueCode": "esp.1",
+          "opponent": "Real Sociedad",
+          "score": "2-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "esp.1",
+          "opponent": "Alavés",
+          "score": "0-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "47'"
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "esp.1",
+          "opponent": "Getafe",
+          "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "77'"
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "esp.1",
+          "opponent": "Barcelona",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-06",
+          "leagueCode": "esp.1",
+          "opponent": "Espanyol",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 1,
+          "minute": "56'"
+        }
+      ]
+    },
+    {
+      "id": "364742",
+      "name": "Assane Diao",
+      "team": "Como",
+      "pos": "SUB",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 6,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.33,
+      "cardRatePct": 33,
+      "fouls10": 5,
+      "latestDate": "2026-12-05",
+      "oldestDate": "2026-09-10",
+      "last10": [
+        {
+          "date": "2026-12-05",
+          "leagueCode": "ita.1",
+          "opponent": "Monza",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-14",
           "leagueCode": "uefa.champions",
-          "opponent": "Dortmund",
+          "opponent": "Feyenoord",
+          "score": "3-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-11",
+          "leagueCode": "ita.1",
+          "opponent": "AS Roma",
+          "score": "0-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "45'+2'"
+        },
+        {
+          "date": "2026-09-20",
+          "leagueCode": "ita.1",
+          "opponent": "Frosinone",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+4'"
+        },
+        {
+          "date": "2026-09-14",
+          "leagueCode": "ita.1",
+          "opponent": "Parma",
           "score": "2-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
         },
         {
-          "date": "2026-10-25",
-          "leagueCode": "esp.1",
-          "opponent": "Celta Vigo",
-          "score": "0-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "43'"
-        },
-        {
-          "date": "2026-10-17",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "2-5",
-          "yc": 1,
-          "rc": 0,
-          "minute": "61'"
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "5-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "1-0",
+          "date": "2026-09-10",
+          "leagueCode": "uefa.champions",
+          "opponent": "RB Leipzig",
+          "score": "4-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -25625,78 +26057,6 @@
       ]
     },
     {
-      "id": "272873",
-      "name": "Jay Idzes",
-      "team": "Sassuolo",
-      "pos": "CD-R",
-      "leagueCode": "ita.1",
-      "leagueName": "سری آ ایتالیا",
-      "matchesCount": 6,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.33,
-      "cardRatePct": 33,
-      "fouls10": 8,
-      "latestDate": "2026-11-29",
-      "oldestDate": "2026-09-06",
-      "last10": [
-        {
-          "date": "2026-11-29",
-          "leagueCode": "ita.1",
-          "opponent": "Napoli",
-          "score": "0-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "35'"
-        },
-        {
-          "date": "2026-11-22",
-          "leagueCode": "ita.1",
-          "opponent": "Genoa",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "ita.1",
-          "opponent": "AS Roma",
-          "score": "3-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-02",
-          "leagueCode": "ita.1",
-          "opponent": "Fiorentina",
-          "score": "2-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-13",
-          "leagueCode": "ita.1",
-          "opponent": "Juventus",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-06",
-          "leagueCode": "ita.1",
-          "opponent": "Bologna",
-          "score": "2-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "54'"
-        }
-      ]
-    },
-    {
       "id": "309110",
       "name": "Martin Vitík",
       "team": "Bologna",
@@ -25762,78 +26122,6 @@
           "leagueCode": "ita.1",
           "opponent": "Cagliari",
           "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "386989",
-      "name": "Christ Inao Oulaï",
-      "team": "Fiorentina",
-      "pos": "LM",
-      "leagueCode": "ita.1",
-      "leagueName": "سری آ ایتالیا",
-      "matchesCount": 6,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.33,
-      "cardRatePct": 33,
-      "fouls10": 7,
-      "latestDate": "2026-11-23",
-      "oldestDate": "2026-09-05",
-      "last10": [
-        {
-          "date": "2026-11-23",
-          "leagueCode": "ita.1",
-          "opponent": "Monza",
-          "score": "3-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "ita.1",
-          "opponent": "Juventus",
-          "score": "2-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "50'"
-        },
-        {
-          "date": "2026-11-02",
-          "leagueCode": "ita.1",
-          "opponent": "Sassuolo",
-          "score": "2-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-29",
-          "leagueCode": "ita.1",
-          "opponent": "Atalanta",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "ita.1",
-          "opponent": "Genoa",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "21'"
-        },
-        {
-          "date": "2026-09-05",
-          "leagueCode": "ita.1",
-          "opponent": "Torino",
-          "score": "1-2",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -26606,6 +26894,249 @@
       ]
     },
     {
+      "id": "263705",
+      "name": "Gianluca Busio",
+      "team": "Venezia",
+      "pos": "CM-L",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 7,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.29,
+      "cardRatePct": 29,
+      "fouls10": 2,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-06",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Sassuolo",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "66'"
+        },
+        {
+          "date": "2026-11-27",
+          "leagueCode": "ita.1",
+          "opponent": "Bologna",
+          "score": "0-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-22",
+          "leagueCode": "ita.1",
+          "opponent": "Juventus",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "ita.1",
+          "opponent": "Como",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-28",
+          "leagueCode": "ita.1",
+          "opponent": "Inter Milan",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-11",
+          "leagueCode": "ita.1",
+          "opponent": "Fiorentina",
+          "score": "2-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-06",
+          "leagueCode": "ita.1",
+          "opponent": "Frosinone",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "40'"
+        }
+      ]
+    },
+    {
+      "id": "272873",
+      "name": "Jay Idzes",
+      "team": "Sassuolo",
+      "pos": "CD-R",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 7,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.29,
+      "cardRatePct": 29,
+      "fouls10": 8,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-06",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Venezia",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "ita.1",
+          "opponent": "Napoli",
+          "score": "0-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "35'"
+        },
+        {
+          "date": "2026-11-22",
+          "leagueCode": "ita.1",
+          "opponent": "Genoa",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "ita.1",
+          "opponent": "AS Roma",
+          "score": "3-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-02",
+          "leagueCode": "ita.1",
+          "opponent": "Fiorentina",
+          "score": "2-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-13",
+          "leagueCode": "ita.1",
+          "opponent": "Juventus",
+          "score": "3-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-06",
+          "leagueCode": "ita.1",
+          "opponent": "Bologna",
+          "score": "2-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "54'"
+        }
+      ]
+    },
+    {
+      "id": "386989",
+      "name": "Christ Inao Oulaï",
+      "team": "Fiorentina",
+      "pos": "CM",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 7,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.29,
+      "cardRatePct": 29,
+      "fouls10": 8,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-05",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Cagliari",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-23",
+          "leagueCode": "ita.1",
+          "opponent": "Monza",
+          "score": "3-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "ita.1",
+          "opponent": "Juventus",
+          "score": "2-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "50'"
+        },
+        {
+          "date": "2026-11-02",
+          "leagueCode": "ita.1",
+          "opponent": "Sassuolo",
+          "score": "2-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-29",
+          "leagueCode": "ita.1",
+          "opponent": "Atalanta",
+          "score": "2-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "ita.1",
+          "opponent": "Genoa",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "21'"
+        },
+        {
+          "date": "2026-09-05",
+          "leagueCode": "ita.1",
+          "opponent": "Torino",
+          "score": "1-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
       "id": "99909",
       "name": "Thomas Kristensen",
       "team": "Atalanta",
@@ -26845,168 +27376,6 @@
           "yc": 1,
           "rc": 0,
           "minute": "67'"
-        }
-      ]
-    },
-    {
-      "id": "364742",
-      "name": "Assane Diao",
-      "team": "Como",
-      "pos": "SUB",
-      "leagueCode": "ita.1",
-      "leagueName": "سری آ ایتالیا",
-      "matchesCount": 7,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.29,
-      "cardRatePct": 29,
-      "fouls10": 7,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "ita.1",
-          "opponent": "Monza",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-14",
-          "leagueCode": "uefa.champions",
-          "opponent": "Feyenoord",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "ita.1",
-          "opponent": "AS Roma",
-          "score": "0-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "45'+2'"
-        },
-        {
-          "date": "2026-09-20",
-          "leagueCode": "ita.1",
-          "opponent": "Frosinone",
-          "score": "2-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+4'"
-        },
-        {
-          "date": "2026-09-14",
-          "leagueCode": "ita.1",
-          "opponent": "Parma",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-10",
-          "leagueCode": "uefa.champions",
-          "opponent": "RB Leipzig",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "ita.1",
-          "opponent": "Genoa",
-          "score": "1-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "333938",
-      "name": "Jacopo Fazzini",
-      "team": "Cagliari",
-      "pos": "SUB",
-      "leagueCode": "ita.1",
-      "leagueName": "سری آ ایتالیا",
-      "matchesCount": 7,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.29,
-      "cardRatePct": 29,
-      "fouls10": 3,
-      "latestDate": "2026-11-30",
-      "oldestDate": "2026-09-07",
-      "last10": [
-        {
-          "date": "2026-11-30",
-          "leagueCode": "ita.1",
-          "opponent": "Milan",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "ita.1",
-          "opponent": "Como",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "ita.1",
-          "opponent": "Frosinone",
-          "score": "1-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "69'"
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "ita.1",
-          "opponent": "Lazio",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "59'"
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "ita.1",
-          "opponent": "Juventus",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "ita.1",
-          "opponent": "Atalanta",
-          "score": "1-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-07",
-          "leagueCode": "ita.1",
-          "opponent": "Lecce",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
         }
       ]
     },
@@ -27416,6 +27785,168 @@
       ]
     },
     {
+      "id": "379070",
+      "name": "Rayan Mandengue",
+      "team": "AJ Auxerre",
+      "pos": "LB",
+      "leagueCode": "fra.1",
+      "leagueName": "لیگ ۱ فرانسه",
+      "matchesCount": 7,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.29,
+      "cardRatePct": 29,
+      "fouls10": 7,
+      "latestDate": "2026-12-05",
+      "oldestDate": "2026-09-12",
+      "last10": [
+        {
+          "date": "2026-12-05",
+          "leagueCode": "fra.1",
+          "opponent": "Lille",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "32'"
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "0-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "50'"
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "fra.1",
+          "opponent": "Strasbourg",
+          "score": "5-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-20",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "362476",
+      "name": "Christ Makosso",
+      "team": "AJ Auxerre",
+      "pos": "SUB",
+      "leagueCode": "fra.1",
+      "leagueName": "لیگ ۱ فرانسه",
+      "matchesCount": 7,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.29,
+      "cardRatePct": 29,
+      "fouls10": 7,
+      "latestDate": "2026-12-05",
+      "oldestDate": "2026-09-12",
+      "last10": [
+        {
+          "date": "2026-12-05",
+          "leagueCode": "fra.1",
+          "opponent": "Lille",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "fra.1",
+          "opponent": "Strasbourg",
+          "score": "5-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "60'"
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "fra.1",
+          "opponent": "Le Havre AC",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-20",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "73'"
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "fra.1",
+          "opponent": "Auxerre",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
       "id": "252740",
       "name": "Aron Donnum",
       "team": "Toulouse",
@@ -27574,6 +28105,87 @@
           "yc": 1,
           "rc": 0,
           "minute": "58'"
+        }
+      ]
+    },
+    {
+      "id": "195501",
+      "name": "Aleksandr Golovin",
+      "team": "AS Monaco",
+      "pos": "AM",
+      "leagueCode": "fra.1",
+      "leagueName": "لیگ ۱ فرانسه",
+      "matchesCount": 7,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.29,
+      "cardRatePct": 29,
+      "fouls10": 7,
+      "latestDate": "2026-11-08",
+      "oldestDate": "2026-09-12",
+      "last10": [
+        {
+          "date": "2026-11-08",
+          "leagueCode": "fra.1",
+          "opponent": "Le Mans",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "fra.1",
+          "opponent": "Paris FC",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "fra.1",
+          "opponent": "Lorient",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "2-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "54'"
+        },
+        {
+          "date": "2026-09-18",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "fra.1",
+          "opponent": "Strasbourg",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'"
         }
       ]
     },
@@ -28478,6 +29090,96 @@
       ]
     },
     {
+      "id": "310637",
+      "name": "Álvaro Carreras",
+      "team": "Real Madrid",
+      "pos": "SUB",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
+      "matchesCount": 8,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.25,
+      "cardRatePct": 25,
+      "fouls10": 4,
+      "latestDate": "2026-12-02",
+      "oldestDate": "2026-09-08",
+      "last10": [
+        {
+          "date": "2026-12-02",
+          "leagueCode": "esp.1",
+          "opponent": "Real Sociedad",
+          "score": "0-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "esp.1",
+          "opponent": "Celta Vigo",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-04",
+          "leagueCode": "uefa.champions",
+          "opponent": "AEK Athens",
+          "score": "2-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-21",
+          "leagueCode": "uefa.champions",
+          "opponent": "RB Leipzig",
+          "score": "4-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "68'"
+        },
+        {
+          "date": "2026-10-14",
+          "leagueCode": "uefa.champions",
+          "opponent": "AS Roma",
+          "score": "3-4",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+5'"
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "esp.1",
+          "opponent": "Villarreal",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "esp.1",
+          "opponent": "Rayo",
+          "score": "4-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-08",
+          "leagueCode": "uefa.champions",
+          "opponent": "Inter Milan",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
       "id": "169089",
       "name": "Moi Gómez",
       "team": "Osasuna",
@@ -28651,6 +29353,96 @@
           "leagueCode": "esp.1",
           "opponent": "Athletic",
           "score": "3-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "333938",
+      "name": "Jacopo Fazzini",
+      "team": "Cagliari",
+      "pos": "CF-R",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 8,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.25,
+      "cardRatePct": 25,
+      "fouls10": 5,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-07",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "ita.1",
+          "opponent": "Fiorentina",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-30",
+          "leagueCode": "ita.1",
+          "opponent": "Milan",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "ita.1",
+          "opponent": "Como",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "ita.1",
+          "opponent": "Frosinone",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "69'"
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "ita.1",
+          "opponent": "Lazio",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "59'"
+        },
+        {
+          "date": "2026-10-11",
+          "leagueCode": "ita.1",
+          "opponent": "Juventus",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "ita.1",
+          "opponent": "Atalanta",
+          "score": "1-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-07",
+          "leagueCode": "ita.1",
+          "opponent": "Lecce",
+          "score": "1-0",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -29558,96 +30350,6 @@
       ]
     },
     {
-      "id": "362476",
-      "name": "Christ Makosso",
-      "team": "AJ Auxerre",
-      "pos": "SUB",
-      "leagueCode": "fra.1",
-      "leagueName": "لیگ ۱ فرانسه",
-      "matchesCount": 8,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.25,
-      "cardRatePct": 25,
-      "fouls10": 7,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "fra.1",
-          "opponent": "Lille",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "fra.1",
-          "opponent": "Monaco",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "fra.1",
-          "opponent": "Strasbourg",
-          "score": "5-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "60'"
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "fra.1",
-          "opponent": "Le Havre AC",
-          "score": "1-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-20",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "73'"
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "fra.1",
-          "opponent": "Auxerre",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "fra.1",
-          "opponent": "Lyon",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "287572",
       "name": "Samir Chergui",
       "team": "Paris FC",
@@ -30001,96 +30703,6 @@
           "leagueCode": "fra.1",
           "opponent": "Nice",
           "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "195501",
-      "name": "Aleksandr Golovin",
-      "team": "AS Monaco",
-      "pos": "AM",
-      "leagueCode": "fra.1",
-      "leagueName": "لیگ ۱ فرانسه",
-      "matchesCount": 8,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.25,
-      "cardRatePct": 25,
-      "fouls10": 9,
-      "latestDate": "2026-11-08",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-11-08",
-          "leagueCode": "fra.1",
-          "opponent": "Le Mans",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-01",
-          "leagueCode": "fra.1",
-          "opponent": "Paris FC",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "fra.1",
-          "opponent": "Monaco",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "fra.1",
-          "opponent": "Lorient",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "fra.1",
-          "opponent": "Monaco",
-          "score": "2-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "54'"
-        },
-        {
-          "date": "2026-09-18",
-          "leagueCode": "fra.1",
-          "opponent": "Monaco",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "fra.1",
-          "opponent": "Strasbourg",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'"
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "fra.1",
-          "opponent": "PSG",
-          "score": "1-2",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -31088,6 +31700,105 @@
       ]
     },
     {
+      "id": "258923",
+      "name": "Giorgi Kochorashvili",
+      "team": "Sevilla",
+      "pos": "RM",
+      "leagueCode": "esp.1",
+      "leagueName": "لالیگا اسپانیا",
+      "matchesCount": 9,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.22,
+      "cardRatePct": 22,
+      "fouls10": 4,
+      "latestDate": "2026-12-07",
+      "oldestDate": "2026-09-06",
+      "last10": [
+        {
+          "date": "2026-12-07",
+          "leagueCode": "esp.1",
+          "opponent": "Málaga",
+          "score": "6-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'"
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "esp.1",
+          "opponent": "Real Sociedad",
+          "score": "2-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "esp.1",
+          "opponent": "Betis",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "esp.1",
+          "opponent": "Getafe",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "esp.1",
+          "opponent": "Levante",
+          "score": "3-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-19",
+          "leagueCode": "esp.1",
+          "opponent": "Barcelona",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-16",
+          "leagueCode": "esp.1",
+          "opponent": "Deportivo",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-11",
+          "leagueCode": "esp.1",
+          "opponent": "Valencia",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-06",
+          "leagueCode": "esp.1",
+          "opponent": "Espanyol",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "2'"
+        }
+      ]
+    },
+    {
       "id": "170154",
       "name": "Lucas Torró",
       "team": "Osasuna",
@@ -31583,204 +32294,6 @@
       ]
     },
     {
-      "id": "310637",
-      "name": "Álvaro Carreras",
-      "team": "Real Madrid",
-      "pos": "SUB",
-      "leagueCode": "esp.1",
-      "leagueName": "لالیگا اسپانیا",
-      "matchesCount": 9,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.22,
-      "cardRatePct": 22,
-      "fouls10": 4,
-      "latestDate": "2026-12-02",
-      "oldestDate": "2026-09-04",
-      "last10": [
-        {
-          "date": "2026-12-02",
-          "leagueCode": "esp.1",
-          "opponent": "Real Sociedad",
-          "score": "0-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "esp.1",
-          "opponent": "Celta Vigo",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-04",
-          "leagueCode": "uefa.champions",
-          "opponent": "AEK Athens",
-          "score": "2-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-21",
-          "leagueCode": "uefa.champions",
-          "opponent": "RB Leipzig",
-          "score": "4-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "68'"
-        },
-        {
-          "date": "2026-10-14",
-          "leagueCode": "uefa.champions",
-          "opponent": "AS Roma",
-          "score": "3-4",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+5'"
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "esp.1",
-          "opponent": "Villarreal",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "esp.1",
-          "opponent": "Rayo",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-08",
-          "leagueCode": "uefa.champions",
-          "opponent": "Inter Milan",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-04",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "331785",
-      "name": "Carlos Puga",
-      "team": "Málaga",
-      "pos": "RB",
-      "leagueCode": "esp.1",
-      "leagueName": "لالیگا اسپانیا",
-      "matchesCount": 9,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.22,
-      "cardRatePct": 22,
-      "fouls10": 8,
-      "latestDate": "2026-11-28",
-      "oldestDate": "2026-09-06",
-      "last10": [
-        {
-          "date": "2026-11-28",
-          "leagueCode": "esp.1",
-          "opponent": "Athletic",
-          "score": "3-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-22",
-          "leagueCode": "esp.1",
-          "opponent": "Osasuna",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "esp.1",
-          "opponent": "Betis",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-23",
-          "leagueCode": "esp.1",
-          "opponent": "Alavés",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "esp.1",
-          "opponent": "Real Sociedad",
-          "score": "2-5",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-09",
-          "leagueCode": "esp.1",
-          "opponent": "Espanyol",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "28'"
-        },
-        {
-          "date": "2026-09-17",
-          "leagueCode": "esp.1",
-          "opponent": "Villarreal",
-          "score": "1-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-13",
-          "leagueCode": "esp.1",
-          "opponent": "Celta Vigo",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-06",
-          "leagueCode": "esp.1",
-          "opponent": "Levante",
-          "score": "0-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+2'"
-        }
-      ]
-    },
-    {
       "id": "181355",
       "name": "Djené",
       "team": "Getafe",
@@ -31975,6 +32488,105 @@
           "yc": 1,
           "rc": 0,
           "minute": "34'"
+        }
+      ]
+    },
+    {
+      "id": "212476",
+      "name": "Kingsley Ehizibue",
+      "team": "Genoa",
+      "pos": "CD-R",
+      "leagueCode": "ita.1",
+      "leagueName": "سری آ ایتالیا",
+      "matchesCount": 9,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.22,
+      "cardRatePct": 22,
+      "fouls10": 7,
+      "latestDate": "2026-12-06",
+      "oldestDate": "2026-09-12",
+      "last10": [
+        {
+          "date": "2026-12-06",
+          "leagueCode": "ita.1",
+          "opponent": "Torino",
+          "score": "2-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-28",
+          "leagueCode": "ita.1",
+          "opponent": "Inter Milan",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-22",
+          "leagueCode": "ita.1",
+          "opponent": "Sassuolo",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "ita.1",
+          "opponent": "Milan",
+          "score": "1-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+4'"
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "ita.1",
+          "opponent": "Lecce",
+          "score": "1-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-28",
+          "leagueCode": "ita.1",
+          "opponent": "Juventus",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "ita.1",
+          "opponent": "Fiorentina",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-20",
+          "leagueCode": "ita.1",
+          "opponent": "Parma",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-09-12",
+          "leagueCode": "ita.1",
+          "opponent": "Frosinone",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "48'"
         }
       ]
     },
@@ -32470,105 +33082,6 @@
           "yc": 1,
           "rc": 0,
           "minute": "79'"
-        }
-      ]
-    },
-    {
-      "id": "284212",
-      "name": "Kristian Thorstvedt",
-      "team": "Sassuolo",
-      "pos": "LM",
-      "leagueCode": "ita.1",
-      "leagueName": "سری آ ایتالیا",
-      "matchesCount": 9,
-      "yellow10": 2,
-      "red10": 1,
-      "avgYellow": 0.22,
-      "cardRatePct": 22,
-      "fouls10": 7,
-      "latestDate": "2026-11-29",
-      "oldestDate": "2026-09-06",
-      "last10": [
-        {
-          "date": "2026-11-29",
-          "leagueCode": "ita.1",
-          "opponent": "Napoli",
-          "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-22",
-          "leagueCode": "ita.1",
-          "opponent": "Genoa",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "63'"
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "ita.1",
-          "opponent": "AS Roma",
-          "score": "3-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-27",
-          "leagueCode": "ita.1",
-          "opponent": "Lazio",
-          "score": "2-6",
-          "yc": 0,
-          "rc": 1,
-          "minute": "31'"
-        },
-        {
-          "date": "2026-10-16",
-          "leagueCode": "ita.1",
-          "opponent": "Frosinone",
-          "score": "4-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "ita.1",
-          "opponent": "Milan",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+4'"
-        },
-        {
-          "date": "2026-09-18",
-          "leagueCode": "ita.1",
-          "opponent": "Monza",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-13",
-          "leagueCode": "ita.1",
-          "opponent": "Juventus",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-06",
-          "leagueCode": "ita.1",
-          "opponent": "Bologna",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
         }
       ]
     },
@@ -37519,654 +38032,6 @@
           "yc": 0,
           "rc": 0,
           "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "261598",
-      "name": "Zian Flemming",
-      "team": "Ipswich Town",
-      "pos": "SUB",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 2,
-      "red10": 1,
-      "avgYellow": 0.2,
-      "cardRatePct": 20,
-      "fouls10": 9,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-09-19",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-01",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-28",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "1-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+9'"
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Hull",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-23",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-17",
-          "leagueCode": "eng.1",
-          "opponent": "Man City",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 1,
-          "minute": "90'"
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "1-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+2'"
-        }
-      ]
-    },
-    {
-      "id": "193297",
-      "name": "Youri Tielemans",
-      "team": "Manchester United",
-      "pos": "RM",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 2,
-      "red10": 1,
-      "avgYellow": 0.2,
-      "cardRatePct": 20,
-      "fouls10": 11,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-10-18",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Newcastle",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-28",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "0-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-25",
-          "leagueCode": "uefa.champions",
-          "opponent": "Sporting",
-          "score": "2-2",
-          "yc": 1,
-          "rc": 1,
-          "minute": "40',90'+3'"
-        },
-        {
-          "date": "2026-11-22",
-          "leagueCode": "eng.1",
-          "opponent": "Liverpool",
-          "score": "4-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "4-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-03",
-          "leagueCode": "uefa.champions",
-          "opponent": "Man Utd",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "0-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "40'"
-        },
-        {
-          "date": "2026-10-21",
-          "leagueCode": "uefa.champions",
-          "opponent": "Como",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "366781",
-      "name": "Patrick Dorgu",
-      "team": "Manchester United",
-      "pos": "SUB",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.2,
-      "cardRatePct": 20,
-      "fouls10": 10,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-09-06",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+5'"
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Newcastle",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-28",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "0-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-25",
-          "leagueCode": "uefa.champions",
-          "opponent": "Sporting",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-22",
-          "leagueCode": "eng.1",
-          "opponent": "Liverpool",
-          "score": "4-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "4-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-20",
-          "leagueCode": "eng.1",
-          "opponent": "Fulham",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-13",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-10",
-          "leagueCode": "uefa.champions",
-          "opponent": "Man Utd",
-          "score": "4-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "62'"
-        },
-        {
-          "date": "2026-09-06",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "206172",
-      "name": "Jay Da Silva",
-      "team": "Coventry City",
-      "pos": "SUB",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.2,
-      "cardRatePct": 20,
-      "fouls10": 5,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-09-05",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-28",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "3-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "46'"
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-19",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "45'"
-        },
-        {
-          "date": "2026-10-12",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-13",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "0-5",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man City",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "146679",
-      "name": "Daniel Muñoz",
-      "team": "Nottingham Forest",
-      "pos": "RM",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.2,
-      "cardRatePct": 20,
-      "fouls10": 15,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-09-19",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Hull",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-27",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Bournemouth",
-          "score": "2-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "57'"
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Brentford",
-          "score": "2-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "64'"
-        },
-        {
-          "date": "2026-10-23",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "275842",
-      "name": "Dan Ndoye",
-      "team": "Nottingham Forest",
-      "pos": "CF-R",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.2,
-      "cardRatePct": 20,
-      "fouls10": 8,
-      "latestDate": "2026-12-05",
-      "oldestDate": "2026-09-12",
-      "last10": [
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-27",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Bournemouth",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "69'"
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Brentford",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-23",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-19",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-09-12",
-          "leagueCode": "eng.1",
-          "opponent": "Aston Villa",
-          "score": "1-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "43'"
         }
       ]
     }
