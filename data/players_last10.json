@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27T12:38:35Z",
+  "updatedAt": "2026-12-28T00:44:24Z",
   "source": "ESPN Public Soccer API",
   "windowSize": 10,
-  "playerCount": 1351,
+  "playerCount": 1352,
   "leagueCount": 6,
   "leagues": [
     {
       "code": "eng.1",
       "name": "لیگ برتر انگلیس",
-      "playerCount": 264
+      "playerCount": 265
     },
     {
       "code": "esp.1",
@@ -142,114 +142,6 @@
           "yc": 1,
           "rc": 0,
           "minute": "64'"
-        }
-      ]
-    },
-    {
-      "id": "297370",
-      "name": "Yéremy Pino",
-      "team": "Crystal Palace",
-      "pos": "CF-L",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 6,
-      "red10": 0,
-      "avgYellow": 0.6,
-      "cardRatePct": 60,
-      "fouls10": 7,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-11",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "14'"
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Aston Villa",
-          "score": "3-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "38'"
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Chelsea",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "3-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "75'"
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "1-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "71'"
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "75'"
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Brighton",
-          "score": "5-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "60'"
         }
       ]
     },
@@ -445,6 +337,114 @@
           "leagueCode": "ita.1",
           "opponent": "Sassuolo",
           "score": "4-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "297370",
+      "name": "Yéremy Pino",
+      "team": "Crystal Palace",
+      "pos": "CF-L",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 10,
+      "yellow10": 5,
+      "red10": 0,
+      "avgYellow": 0.5,
+      "cardRatePct": 50,
+      "fouls10": 7,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-18",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-20",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "2-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "14'"
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Aston Villa",
+          "score": "3-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "38'"
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "Chelsea",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "75'"
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "1-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "71'"
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "0-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "75'"
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "eng.1",
+          "opponent": "Brighton",
+          "score": "5-0",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -1316,6 +1316,87 @@
       ]
     },
     {
+      "id": "343964",
+      "name": "Ousmane Diomande",
+      "team": "Nottingham Forest",
+      "pos": "CD",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 7,
+      "yellow10": 4,
+      "red10": 0,
+      "avgYellow": 0.57,
+      "cardRatePct": 57,
+      "fouls10": 9,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-11",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "54'"
+        },
+        {
+          "date": "2026-12-20",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "68'"
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "2-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "71'"
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "0-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+2'"
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "Hull",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-11",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
       "id": "112988",
       "name": "Michel Diaz",
       "team": "Troyes",
@@ -1390,6 +1471,96 @@
           "leagueCode": "fra.1",
           "opponent": "Marseille",
           "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "387659",
+      "name": "Caleb Yirenkyi",
+      "team": "Coventry City",
+      "pos": "SUB",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 8,
+      "yellow10": 4,
+      "red10": 0,
+      "avgYellow": 0.5,
+      "cardRatePct": 50,
+      "fouls10": 13,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-12",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "1-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+7'"
+        },
+        {
+          "date": "2026-12-19",
+          "leagueCode": "eng.1",
+          "opponent": "Bournemouth",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "27'"
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "0-6",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "eng.1",
+          "opponent": "Everton",
+          "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "88'"
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-24",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-19",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "20'"
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "4-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -3116,6 +3287,114 @@
       ]
     },
     {
+      "id": "307114",
+      "name": "Liam Delap",
+      "team": "Nottingham Forest",
+      "pos": "F",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 10,
+      "yellow10": 4,
+      "red10": 0,
+      "avgYellow": 0.4,
+      "cardRatePct": 40,
+      "fouls10": 25,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-18",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "49'"
+        },
+        {
+          "date": "2026-12-20",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "2-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "Hull",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "45'+10'"
+        },
+        {
+          "date": "2026-11-27",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "80'"
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Bournemouth",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "45'"
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Brentford",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-23",
+          "leagueCode": "eng.1",
+          "opponent": "Ipswich",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
       "id": "234698",
       "name": "Matty Cash",
       "team": "Aston Villa",
@@ -4412,114 +4691,6 @@
       ]
     },
     {
-      "id": "256115",
-      "name": "Pedro Neto",
-      "team": "Chelsea",
-      "pos": "AM-L",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 4,
-      "red10": 0,
-      "avgYellow": 0.4,
-      "cardRatePct": 40,
-      "fouls10": 8,
-      "latestDate": "2026-12-21",
-      "oldestDate": "2026-10-17",
-      "last10": [
-        {
-          "date": "2026-12-21",
-          "leagueCode": "eng.1",
-          "opponent": "Aston Villa",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-12",
-          "leagueCode": "eng.1",
-          "opponent": "Man City",
-          "score": "3-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Liverpool",
-          "score": "3-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-27",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "71'"
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "1-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "1-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "55'"
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "79'"
-        },
-        {
-          "date": "2026-10-17",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "27'"
-        }
-      ]
-    },
-    {
       "id": "301524",
       "name": "João Gomes",
       "team": "Aston Villa",
@@ -4624,114 +4795,6 @@
           "yc": 0,
           "rc": 0,
           "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "314858",
-      "name": "Andrey Santos",
-      "team": "Manchester United",
-      "pos": "LM",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 4,
-      "red10": 0,
-      "avgYellow": 0.4,
-      "cardRatePct": 40,
-      "fouls10": 11,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-21",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Arsenal",
-          "score": "3-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "64'"
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-08",
-          "leagueCode": "uefa.champions",
-          "opponent": "Man Utd",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Newcastle",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "82'"
-        },
-        {
-          "date": "2026-11-25",
-          "leagueCode": "uefa.champions",
-          "opponent": "Sporting",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-22",
-          "leagueCode": "eng.1",
-          "opponent": "Liverpool",
-          "score": "4-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Chelsea",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "0-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "22'"
-        },
-        {
-          "date": "2026-10-21",
-          "leagueCode": "uefa.champions",
-          "opponent": "Como",
-          "score": "4-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "25'"
         }
       ]
     },
@@ -4948,114 +5011,6 @@
           "yc": 1,
           "rc": 0,
           "minute": "45'+2'"
-        }
-      ]
-    },
-    {
-      "id": "338894",
-      "name": "Murillo",
-      "team": "Nottingham Forest",
-      "pos": "CD-L",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 4,
-      "red10": 0,
-      "avgYellow": 0.4,
-      "cardRatePct": 40,
-      "fouls10": 11,
-      "latestDate": "2026-12-13",
-      "oldestDate": "2026-10-11",
-      "last10": [
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "2-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "81'"
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Hull",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-27",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Bournemouth",
-          "score": "2-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+1'"
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Brentford",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-23",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "54'"
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+4'"
         }
       ]
     },
@@ -7364,78 +7319,6 @@
       ]
     },
     {
-      "id": "343964",
-      "name": "Ousmane Diomande",
-      "team": "Nottingham Forest",
-      "pos": "CD-L",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 6,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.5,
-      "cardRatePct": 50,
-      "fouls10": 6,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-11",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "68'"
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "2-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "71'"
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+2'"
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Hull",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "235693",
       "name": "Igor Zubeldia",
       "team": "Real Sociedad",
@@ -7789,87 +7672,6 @@
           "leagueCode": "fra.1",
           "opponent": "Brest",
           "score": "5-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "387659",
-      "name": "Caleb Yirenkyi",
-      "team": "Coventry City",
-      "pos": "CF-R",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 7,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.43,
-      "cardRatePct": 43,
-      "fouls10": 12,
-      "latestDate": "2026-12-19",
-      "oldestDate": "2026-10-12",
-      "last10": [
-        {
-          "date": "2026-12-19",
-          "leagueCode": "eng.1",
-          "opponent": "Bournemouth",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "27'"
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "0-6",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "88'"
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-19",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "20'"
-        },
-        {
-          "date": "2026-10-12",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "4-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -9772,6 +9574,105 @@
           "yc": 1,
           "rc": 0,
           "minute": "90'+3'"
+        }
+      ]
+    },
+    {
+      "id": "315668",
+      "name": "Darío Osorio",
+      "team": "Crystal Palace",
+      "pos": "CF-R",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 9,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.33,
+      "cardRatePct": 33,
+      "fouls10": 11,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-25",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "48'"
+        },
+        {
+          "date": "2026-12-20",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "2-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "39'"
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Aston Villa",
+          "score": "3-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "62'"
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "3-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
         }
       ]
     },
@@ -12746,6 +12647,870 @@
       ]
     },
     {
+      "id": "236912",
+      "name": "Gustavo Hamer",
+      "team": "Coventry City",
+      "pos": "CM-L",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 7,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-19",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "1-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "82'"
+        },
+        {
+          "date": "2026-12-19",
+          "leagueCode": "eng.1",
+          "opponent": "Bournemouth",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "0-6",
+          "yc": 1,
+          "rc": 0,
+          "minute": "68'"
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+2'"
+        },
+        {
+          "date": "2026-12-01",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-28",
+          "leagueCode": "eng.1",
+          "opponent": "Leeds",
+          "score": "3-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "3-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "eng.1",
+          "opponent": "Everton",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-24",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-19",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "289877",
+      "name": "Moisés Caicedo",
+      "team": "Chelsea",
+      "pos": "LM",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 13,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-24",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-21",
+          "leagueCode": "eng.1",
+          "opponent": "Aston Villa",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-12",
+          "leagueCode": "eng.1",
+          "opponent": "Man City",
+          "score": "3-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "31'"
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Liverpool",
+          "score": "3-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "68'"
+        },
+        {
+          "date": "2026-11-27",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "3-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Leeds",
+          "score": "1-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "76'"
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-24",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "256115",
+      "name": "Pedro Neto",
+      "team": "Chelsea",
+      "pos": "AM-L",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 6,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-24",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-21",
+          "leagueCode": "eng.1",
+          "opponent": "Aston Villa",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-12",
+          "leagueCode": "eng.1",
+          "opponent": "Man City",
+          "score": "3-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Liverpool",
+          "score": "3-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-27",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "71'"
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Leeds",
+          "score": "1-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "55'"
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-24",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "0-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "79'"
+        }
+      ]
+    },
+    {
+      "id": "157073",
+      "name": "Harry Maguire",
+      "team": "Manchester United",
+      "pos": "CD-R",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 6,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-11-03",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "54'"
+        },
+        {
+          "date": "2026-12-20",
+          "leagueCode": "eng.1",
+          "opponent": "Arsenal",
+          "score": "3-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-08",
+          "leagueCode": "uefa.champions",
+          "opponent": "Man Utd",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-28",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "0-4",
+          "yc": 1,
+          "rc": 0,
+          "minute": "86'"
+        },
+        {
+          "date": "2026-11-25",
+          "leagueCode": "uefa.champions",
+          "opponent": "Sporting",
+          "score": "2-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-22",
+          "leagueCode": "eng.1",
+          "opponent": "Liverpool",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "4-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-03",
+          "leagueCode": "uefa.champions",
+          "opponent": "Man Utd",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "78'"
+        }
+      ]
+    },
+    {
+      "id": "356044",
+      "name": "Ayden Heaven",
+      "team": "Manchester United",
+      "pos": "SUB",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 7,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-13",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-08",
+          "leagueCode": "uefa.champions",
+          "opponent": "Man Utd",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "Newcastle",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "4-4",
+          "yc": 1,
+          "rc": 0,
+          "minute": "57'"
+        },
+        {
+          "date": "2026-11-03",
+          "leagueCode": "uefa.champions",
+          "opponent": "Man Utd",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "70'"
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Chelsea",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "0-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "37'"
+        },
+        {
+          "date": "2026-10-13",
+          "leagueCode": "uefa.champions",
+          "opponent": "Atlético",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "314858",
+      "name": "Andrey Santos",
+      "team": "Manchester United",
+      "pos": "SUB",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 9,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-25",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-20",
+          "leagueCode": "eng.1",
+          "opponent": "Arsenal",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "64'"
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-08",
+          "leagueCode": "uefa.champions",
+          "opponent": "Man Utd",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "Newcastle",
+          "score": "2-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "82'"
+        },
+        {
+          "date": "2026-11-25",
+          "leagueCode": "uefa.champions",
+          "opponent": "Sporting",
+          "score": "2-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-22",
+          "leagueCode": "eng.1",
+          "opponent": "Liverpool",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Chelsea",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "0-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "22'"
+        }
+      ]
+    },
+    {
+      "id": "338894",
+      "name": "Murillo",
+      "team": "Nottingham Forest",
+      "pos": "CD-L",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 12,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-18",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "2-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "81'"
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "0-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "Hull",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-27",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "3-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Bournemouth",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+1'"
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Brentford",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-23",
+          "leagueCode": "eng.1",
+          "opponent": "Ipswich",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "54'"
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "332648",
+      "name": "Anan Khalaili",
+      "team": "Crystal Palace",
+      "pos": "RM",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 10,
+      "yellow10": 3,
+      "red10": 0,
+      "avgYellow": 0.3,
+      "cardRatePct": 30,
+      "fouls10": 10,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-25",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-20",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "2-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Aston Villa",
+          "score": "3-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'"
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "Chelsea",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+2'"
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "3-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "0-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "79'"
+        }
+      ]
+    },
+    {
       "id": "250936",
       "name": "Boubacar Kamara",
       "team": "Aston Villa",
@@ -14150,330 +14915,6 @@
       ]
     },
     {
-      "id": "289877",
-      "name": "Moisés Caicedo",
-      "team": "Chelsea",
-      "pos": "RM",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 14,
-      "latestDate": "2026-12-21",
-      "oldestDate": "2026-10-17",
-      "last10": [
-        {
-          "date": "2026-12-21",
-          "leagueCode": "eng.1",
-          "opponent": "Aston Villa",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-12",
-          "leagueCode": "eng.1",
-          "opponent": "Man City",
-          "score": "3-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "31'"
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Liverpool",
-          "score": "3-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "68'"
-        },
-        {
-          "date": "2026-11-27",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "1-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "1-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "76'"
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-17",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "296395",
-      "name": "Cole Palmer",
-      "team": "Chelsea",
-      "pos": "SUB",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 2,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 7,
-      "latestDate": "2026-12-21",
-      "oldestDate": "2026-10-17",
-      "last10": [
-        {
-          "date": "2026-12-21",
-          "leagueCode": "eng.1",
-          "opponent": "Aston Villa",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-12",
-          "leagueCode": "eng.1",
-          "opponent": "Man City",
-          "score": "3-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Liverpool",
-          "score": "3-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "32'"
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-27",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "1-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 1,
-          "minute": "64'"
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 1,
-          "minute": "71',80'"
-        },
-        {
-          "date": "2026-10-17",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "65'"
-        }
-      ]
-    },
-    {
-      "id": "307114",
-      "name": "Liam Delap",
-      "team": "Nottingham Forest",
-      "pos": "F",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 25,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-11",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Hull",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "45'+10'"
-        },
-        {
-          "date": "2026-11-27",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "80'"
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Bournemouth",
-          "score": "2-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "45'"
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Brentford",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-23",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "276220",
       "name": "James Garner",
       "team": "Everton",
@@ -14575,222 +15016,6 @@
           "leagueCode": "eng.1",
           "opponent": "Chelsea",
           "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "219362",
-      "name": "Daichi Kamada",
-      "team": "Crystal Palace",
-      "pos": "CM-L",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 5,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-18",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "2-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "69'"
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+6'"
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Aston Villa",
-          "score": "3-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Chelsea",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-29",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "1-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Brighton",
-          "score": "5-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "51'"
-        }
-      ]
-    },
-    {
-      "id": "332648",
-      "name": "Anan Khalaili",
-      "team": "Crystal Palace",
-      "pos": "SUB",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 10,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-18",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Aston Villa",
-          "score": "3-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'"
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Chelsea",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-29",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+2'"
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "1-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "79'"
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Brighton",
-          "score": "5-0",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -14902,114 +15127,6 @@
           "yc": 0,
           "rc": 0,
           "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "157073",
-      "name": "Harry Maguire",
-      "team": "Manchester United",
-      "pos": "CD-R",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 7,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-31",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Arsenal",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-08",
-          "leagueCode": "uefa.champions",
-          "opponent": "Man Utd",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-28",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "0-4",
-          "yc": 1,
-          "rc": 0,
-          "minute": "86'"
-        },
-        {
-          "date": "2026-11-25",
-          "leagueCode": "uefa.champions",
-          "opponent": "Sporting",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-22",
-          "leagueCode": "eng.1",
-          "opponent": "Liverpool",
-          "score": "4-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "4-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-03",
-          "leagueCode": "uefa.champions",
-          "opponent": "Man Utd",
-          "score": "3-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "78'"
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Chelsea",
-          "score": "2-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "65'"
         }
       ]
     },
@@ -15331,114 +15448,6 @@
           "leagueCode": "uefa.champions",
           "opponent": "Bayern",
           "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "356044",
-      "name": "Ayden Heaven",
-      "team": "Manchester United",
-      "pos": "CD-L",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 10,
-      "yellow10": 3,
-      "red10": 0,
-      "avgYellow": 0.3,
-      "cardRatePct": 30,
-      "fouls10": 7,
-      "latestDate": "2026-12-13",
-      "oldestDate": "2026-10-10",
-      "last10": [
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-08",
-          "leagueCode": "uefa.champions",
-          "opponent": "Man Utd",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Newcastle",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "4-4",
-          "yc": 1,
-          "rc": 0,
-          "minute": "57'"
-        },
-        {
-          "date": "2026-11-03",
-          "leagueCode": "uefa.champions",
-          "opponent": "Man Utd",
-          "score": "3-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "70'"
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Chelsea",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "0-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "37'"
-        },
-        {
-          "date": "2026-10-13",
-          "leagueCode": "uefa.champions",
-          "opponent": "Atlético",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "1-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -21530,114 +21539,6 @@
       ]
     },
     {
-      "id": "230945",
-      "name": "Marcus Rashford",
-      "team": "Manchester United",
-      "pos": "F",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 4,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.5,
-      "cardRatePct": 50,
-      "fouls10": 5,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-10",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Arsenal",
-          "score": "3-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "74'"
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-13",
-          "leagueCode": "uefa.champions",
-          "opponent": "Atlético",
-          "score": "2-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "52'"
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "270190",
-      "name": "Wesley Fofana",
-      "team": "Chelsea",
-      "pos": "CD-R",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 4,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.5,
-      "cardRatePct": 50,
-      "fouls10": 3,
-      "latestDate": "2026-11-27",
-      "oldestDate": "2026-10-31",
-      "last10": [
-        {
-          "date": "2026-11-27",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "49'"
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "1-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "1-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+2'"
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
       "id": "350947",
       "name": "Diego Murillo",
       "team": "Málaga",
@@ -21958,6 +21859,132 @@
           "yc": 1,
           "rc": 0,
           "minute": "27'"
+        }
+      ]
+    },
+    {
+      "id": "270190",
+      "name": "Wesley Fofana",
+      "team": "Chelsea",
+      "pos": "SUB",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 5,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.4,
+      "cardRatePct": 40,
+      "fouls10": 3,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-31",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-27",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "49'"
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Leeds",
+          "score": "1-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+2'"
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "230945",
+      "name": "Marcus Rashford",
+      "team": "Manchester United",
+      "pos": "F",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 5,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.4,
+      "cardRatePct": 40,
+      "fouls10": 5,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-10",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-20",
+          "leagueCode": "eng.1",
+          "opponent": "Arsenal",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "74'"
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-13",
+          "leagueCode": "uefa.champions",
+          "opponent": "Atlético",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "52'"
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
         }
       ]
     },
@@ -25814,87 +25841,6 @@
       ]
     },
     {
-      "id": "167127",
-      "name": "Luke Shaw",
-      "team": "Manchester United",
-      "pos": "CD-L",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 7,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.29,
-      "cardRatePct": 29,
-      "fouls10": 6,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-10",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Arsenal",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-08",
-          "leagueCode": "uefa.champions",
-          "opponent": "Man Utd",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "52'"
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Newcastle",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-28",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "0-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "78'"
-        }
-      ]
-    },
-    {
       "id": "357145",
       "name": "Elliot Stroud",
       "team": "Hull City",
@@ -25969,87 +25915,6 @@
           "leagueCode": "eng.1",
           "opponent": "Hull",
           "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "298518",
-      "name": "James McAtee",
-      "team": "Nottingham Forest",
-      "pos": "CM-R",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 7,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.29,
-      "cardRatePct": 29,
-      "fouls10": 5,
-      "latestDate": "2026-11-27",
-      "oldestDate": "2026-10-11",
-      "last10": [
-        {
-          "date": "2026-11-27",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Bournemouth",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-07",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "64'"
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Brentford",
-          "score": "2-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "83'"
-        },
-        {
-          "date": "2026-10-23",
-          "leagueCode": "eng.1",
-          "opponent": "Ipswich",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "3-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -27272,10 +27137,10 @@
       ]
     },
     {
-      "id": "213718",
-      "name": "Ibrahim Sangaré",
-      "team": "Nottingham Forest",
-      "pos": "CM-L",
+      "id": "167127",
+      "name": "Luke Shaw",
+      "team": "Manchester United",
+      "pos": "CD-L",
       "leagueCode": "eng.1",
       "leagueName": "لیگ برتر انگلیس",
       "matchesCount": 8,
@@ -27283,15 +27148,24 @@
       "red10": 0,
       "avgYellow": 0.25,
       "cardRatePct": 25,
-      "fouls10": 6,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-11",
+      "fouls10": 7,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-10",
       "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
         {
           "date": "2026-12-20",
           "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "2-1",
+          "opponent": "Arsenal",
+          "score": "3-2",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -27299,17 +27173,26 @@
         {
           "date": "2026-12-13",
           "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "2-2",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-08",
+          "leagueCode": "uefa.champions",
+          "opponent": "Man Utd",
+          "score": "1-1",
           "yc": 1,
           "rc": 0,
-          "minute": "90'+5'"
+          "minute": "52'"
         },
         {
           "date": "2026-12-05",
           "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "0-0",
+          "opponent": "Man Utd",
+          "score": "3-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -27317,8 +27200,53 @@
         {
           "date": "2026-12-02",
           "leagueCode": "eng.1",
-          "opponent": "Hull",
+          "opponent": "Newcastle",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-28",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "0-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
           "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "78'"
+        }
+      ]
+    },
+    {
+      "id": "298518",
+      "name": "James McAtee",
+      "team": "Nottingham Forest",
+      "pos": "SUB",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 8,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.25,
+      "cardRatePct": 25,
+      "fouls10": 5,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-11",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -27328,15 +27256,42 @@
           "leagueCode": "eng.1",
           "opponent": "Nottm Forest",
           "score": "3-2",
-          "yc": 1,
+          "yc": 0,
           "rc": 0,
-          "minute": "90'+3'"
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Bournemouth",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
         },
         {
           "date": "2026-11-07",
           "leagueCode": "eng.1",
           "opponent": "Nottm Forest",
           "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "64'"
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Brentford",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "83'"
+        },
+        {
+          "date": "2026-10-23",
+          "leagueCode": "eng.1",
+          "opponent": "Ipswich",
+          "score": "1-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -27355,186 +27310,6 @@
           "leagueCode": "eng.1",
           "opponent": "C Palace",
           "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "315668",
-      "name": "Darío Osorio",
-      "team": "Crystal Palace",
-      "pos": "CF-R",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 8,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.25,
-      "cardRatePct": 25,
-      "fouls10": 8,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-25",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "2-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "39'"
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Aston Villa",
-          "score": "3-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "62'"
-        },
-        {
-          "date": "2026-11-29",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "1-3",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "239350",
-      "name": "Noussair Mazraoui",
-      "team": "Manchester United",
-      "pos": "RB",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 8,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.25,
-      "cardRatePct": 25,
-      "fouls10": 9,
-      "latestDate": "2026-12-20",
-      "oldestDate": "2026-10-18",
-      "last10": [
-        {
-          "date": "2026-12-20",
-          "leagueCode": "eng.1",
-          "opponent": "Arsenal",
-          "score": "3-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "83'"
-        },
-        {
-          "date": "2026-12-08",
-          "leagueCode": "uefa.champions",
-          "opponent": "Man Utd",
-          "score": "1-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "56'"
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-25",
-          "leagueCode": "uefa.champions",
-          "opponent": "Sporting",
-          "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-22",
-          "leagueCode": "eng.1",
-          "opponent": "Liverpool",
-          "score": "4-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "4-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-21",
-          "leagueCode": "uefa.champions",
-          "opponent": "Como",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "1-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -27624,276 +27399,6 @@
           "date": "2026-10-10",
           "leagueCode": "eng.1",
           "opponent": "Chelsea",
-          "score": "5-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "206172",
-      "name": "Jay Da Silva",
-      "team": "Coventry City",
-      "pos": "LM",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 8,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.25,
-      "cardRatePct": 25,
-      "fouls10": 4,
-      "latestDate": "2026-12-13",
-      "oldestDate": "2026-10-12",
-      "last10": [
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "0-6",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-28",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "3-0",
-          "yc": 1,
-          "rc": 0,
-          "minute": "46'"
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-19",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "45'"
-        },
-        {
-          "date": "2026-10-12",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "4-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "386252",
-      "name": "Jaydee Canvot",
-      "team": "Crystal Palace",
-      "pos": "CD-L",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 8,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.25,
-      "cardRatePct": 25,
-      "fouls10": 9,
-      "latestDate": "2026-12-13",
-      "oldestDate": "2026-10-11",
-      "last10": [
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Aston Villa",
-          "score": "3-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "52'"
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "Chelsea",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-31",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-25",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "0-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+3'"
-        },
-        {
-          "date": "2026-10-18",
-          "leagueCode": "eng.1",
-          "opponent": "Brighton",
-          "score": "5-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-11",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "127262",
-      "name": "Jordan Henderson",
-      "team": "Chelsea",
-      "pos": "SUB",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 8,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.25,
-      "cardRatePct": 25,
-      "fouls10": 5,
-      "latestDate": "2026-12-12",
-      "oldestDate": "2026-10-10",
-      "last10": [
-        {
-          "date": "2026-12-12",
-          "leagueCode": "eng.1",
-          "opponent": "Man City",
-          "score": "3-3",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+8'"
-        },
-        {
-          "date": "2026-12-02",
-          "leagueCode": "eng.1",
-          "opponent": "C Palace",
-          "score": "2-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-27",
-          "leagueCode": "eng.1",
-          "opponent": "Nottm Forest",
-          "score": "3-2",
-          "yc": 1,
-          "rc": 0,
-          "minute": "61'"
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "1-4",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-08",
-          "leagueCode": "eng.1",
-          "opponent": "Sunderland",
-          "score": "1-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-17",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "0-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-10",
-          "leagueCode": "eng.1",
-          "opponent": "Bournemouth",
           "score": "5-1",
           "yc": 0,
           "rc": 0,
@@ -31322,6 +30827,501 @@
       ]
     },
     {
+      "id": "206172",
+      "name": "Jay Da Silva",
+      "team": "Coventry City",
+      "pos": "SUB",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 9,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.22,
+      "cardRatePct": 22,
+      "fouls10": 4,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-12",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "0-6",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-28",
+          "leagueCode": "eng.1",
+          "opponent": "Leeds",
+          "score": "3-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "46'"
+        },
+        {
+          "date": "2026-11-06",
+          "leagueCode": "eng.1",
+          "opponent": "Everton",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-24",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-19",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "3-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "45'"
+        },
+        {
+          "date": "2026-10-12",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "4-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "127262",
+      "name": "Jordan Henderson",
+      "team": "Chelsea",
+      "pos": "RM",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 9,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.22,
+      "cardRatePct": 22,
+      "fouls10": 6,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-10",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-12",
+          "leagueCode": "eng.1",
+          "opponent": "Man City",
+          "score": "3-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+8'"
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-27",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "61'"
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Leeds",
+          "score": "1-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "1-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-24",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-17",
+          "leagueCode": "eng.1",
+          "opponent": "Everton",
+          "score": "0-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "eng.1",
+          "opponent": "Bournemouth",
+          "score": "5-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "239350",
+      "name": "Noussair Mazraoui",
+      "team": "Manchester United",
+      "pos": "RB",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 9,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.22,
+      "cardRatePct": 22,
+      "fouls10": 11,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-18",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-20",
+          "leagueCode": "eng.1",
+          "opponent": "Arsenal",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "83'"
+        },
+        {
+          "date": "2026-12-08",
+          "leagueCode": "uefa.champions",
+          "opponent": "Man Utd",
+          "score": "1-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "56'"
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-25",
+          "leagueCode": "uefa.champions",
+          "opponent": "Sporting",
+          "score": "2-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-22",
+          "leagueCode": "eng.1",
+          "opponent": "Liverpool",
+          "score": "4-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "4-4",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-21",
+          "leagueCode": "uefa.champions",
+          "opponent": "Como",
+          "score": "4-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "eng.1",
+          "opponent": "Leeds",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "213718",
+      "name": "Ibrahim Sangaré",
+      "team": "Nottingham Forest",
+      "pos": "CM-R",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 9,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.22,
+      "cardRatePct": 22,
+      "fouls10": 8,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-11",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "Man Utd",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-20",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "Sunderland",
+          "score": "2-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+5'"
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "0-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "Hull",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-27",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "3-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+3'"
+        },
+        {
+          "date": "2026-11-07",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "eng.1",
+          "opponent": "Nottm Forest",
+          "score": "0-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-11",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "386252",
+      "name": "Jaydee Canvot",
+      "team": "Crystal Palace",
+      "pos": "CD-L",
+      "leagueCode": "eng.1",
+      "leagueName": "لیگ برتر انگلیس",
+      "matchesCount": 9,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.22,
+      "cardRatePct": 22,
+      "fouls10": 10,
+      "latestDate": "2026-12-27",
+      "oldestDate": "2026-10-11",
+      "last10": [
+        {
+          "date": "2026-12-27",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-13",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "eng.1",
+          "opponent": "Aston Villa",
+          "score": "3-3",
+          "yc": 1,
+          "rc": 0,
+          "minute": "52'"
+        },
+        {
+          "date": "2026-12-02",
+          "leagueCode": "eng.1",
+          "opponent": "Chelsea",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "eng.1",
+          "opponent": "Coventry",
+          "score": "3-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-31",
+          "leagueCode": "eng.1",
+          "opponent": "Spurs",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "0-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+3'"
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "eng.1",
+          "opponent": "Brighton",
+          "score": "5-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-11",
+          "leagueCode": "eng.1",
+          "opponent": "C Palace",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
       "id": "270641",
       "name": "Noah Okafor",
       "team": "Leeds United",
@@ -31909,105 +31909,6 @@
           "leagueCode": "eng.1",
           "opponent": "Hull",
           "score": "2-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        }
-      ]
-    },
-    {
-      "id": "236912",
-      "name": "Gustavo Hamer",
-      "team": "Coventry City",
-      "pos": "CM-L",
-      "leagueCode": "eng.1",
-      "leagueName": "لیگ برتر انگلیس",
-      "matchesCount": 9,
-      "yellow10": 2,
-      "red10": 0,
-      "avgYellow": 0.22,
-      "cardRatePct": 22,
-      "fouls10": 5,
-      "latestDate": "2026-12-19",
-      "oldestDate": "2026-10-19",
-      "last10": [
-        {
-          "date": "2026-12-19",
-          "leagueCode": "eng.1",
-          "opponent": "Bournemouth",
-          "score": "1-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-12-13",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "0-6",
-          "yc": 1,
-          "rc": 0,
-          "minute": "68'"
-        },
-        {
-          "date": "2026-12-05",
-          "leagueCode": "eng.1",
-          "opponent": "Man Utd",
-          "score": "3-1",
-          "yc": 1,
-          "rc": 0,
-          "minute": "90'+2'"
-        },
-        {
-          "date": "2026-12-01",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "2-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-28",
-          "leagueCode": "eng.1",
-          "opponent": "Leeds",
-          "score": "3-0",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-21",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "3-2",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-11-06",
-          "leagueCode": "eng.1",
-          "opponent": "Everton",
-          "score": "3-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-24",
-          "leagueCode": "eng.1",
-          "opponent": "Coventry",
-          "score": "0-1",
-          "yc": 0,
-          "rc": 0,
-          "minute": ""
-        },
-        {
-          "date": "2026-10-19",
-          "leagueCode": "eng.1",
-          "opponent": "Spurs",
-          "score": "3-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
@@ -36562,6 +36463,204 @@
           "leagueCode": "fra.1",
           "opponent": "Rennes",
           "score": "4-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        }
+      ]
+    },
+    {
+      "id": "316559",
+      "name": "Názinho",
+      "team": "AS Monaco",
+      "pos": "SUB",
+      "leagueCode": "fra.1",
+      "leagueName": "لیگ ۱ فرانسه",
+      "matchesCount": 9,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.22,
+      "cardRatePct": 22,
+      "fouls10": 13,
+      "latestDate": "2026-12-13",
+      "oldestDate": "2026-10-10",
+      "last10": [
+        {
+          "date": "2026-12-13",
+          "leagueCode": "fra.1",
+          "opponent": "Rennes",
+          "score": "4-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-05",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "fra.1",
+          "opponent": "Lyon",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "fra.1",
+          "opponent": "Le Mans",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "fra.1",
+          "opponent": "Paris FC",
+          "score": "3-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-25",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "1-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "fra.1",
+          "opponent": "Lorient",
+          "score": "1-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "60'"
+        },
+        {
+          "date": "2026-10-10",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "2-2",
+          "yc": 1,
+          "rc": 0,
+          "minute": "47'"
+        }
+      ]
+    },
+    {
+      "id": "192060",
+      "name": "Corentin Tolisso",
+      "team": "Lyon",
+      "pos": "CM-L",
+      "leagueCode": "fra.1",
+      "leagueName": "لیگ ۱ فرانسه",
+      "matchesCount": 9,
+      "yellow10": 2,
+      "red10": 0,
+      "avgYellow": 0.22,
+      "cardRatePct": 22,
+      "fouls10": 11,
+      "latestDate": "2026-12-13",
+      "oldestDate": "2026-10-09",
+      "last10": [
+        {
+          "date": "2026-12-13",
+          "leagueCode": "fra.1",
+          "opponent": "Marseille",
+          "score": "1-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-12-06",
+          "leagueCode": "fra.1",
+          "opponent": "Troyes",
+          "score": "1-2",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-29",
+          "leagueCode": "fra.1",
+          "opponent": "Monaco",
+          "score": "1-3",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-11-21",
+          "leagueCode": "fra.1",
+          "opponent": "Lille",
+          "score": "0-1",
+          "yc": 1,
+          "rc": 0,
+          "minute": "90'+3'"
+        },
+        {
+          "date": "2026-11-08",
+          "leagueCode": "fra.1",
+          "opponent": "Brest",
+          "score": "2-0",
+          "yc": 1,
+          "rc": 0,
+          "minute": "55'"
+        },
+        {
+          "date": "2026-11-01",
+          "leagueCode": "fra.1",
+          "opponent": "Angers",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-26",
+          "leagueCode": "fra.1",
+          "opponent": "PSG",
+          "score": "2-0",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-18",
+          "leagueCode": "fra.1",
+          "opponent": "Nice",
+          "score": "2-1",
+          "yc": 0,
+          "rc": 0,
+          "minute": ""
+        },
+        {
+          "date": "2026-10-09",
+          "leagueCode": "fra.1",
+          "opponent": "Lens",
+          "score": "2-1",
           "yc": 0,
           "rc": 0,
           "minute": ""
